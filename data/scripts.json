@@ -7,56 +7,56 @@
         "reading": "",
         "ko": "일어나다",
         "pronun": "웨이크 업",
-        "example": "I wake up at 7 AM every day."
+        "example": "I wake up at 7 AM."
       },
       {
         "word": "brush teeth",
         "reading": "",
         "ko": "이 닦다",
-        "pronun": "브러쉬 티쓰",
-        "example": "Don't forget to brush your teeth after eating."
+        "pronun": "브러쉬 티스",
+        "example": "Don't forget to brush your teeth."
       },
       {
         "word": "shower",
         "reading": "",
         "ko": "샤워하다",
         "pronun": "샤워",
-        "example": "I take a shower in the morning."
+        "example": "I take a shower every morning."
       },
       {
         "word": "coffee",
         "reading": "",
         "ko": "커피",
         "pronun": "커피",
-        "example": "I need a cup of coffee to start my day."
-      },
-      {
-        "word": "cafe",
-        "reading": "",
-        "ko": "카페",
-        "pronun": "카페",
-        "example": "Let's meet at the cafe this afternoon."
-      },
-      {
-        "word": "sunny",
-        "reading": "",
-        "ko": "맑은",
-        "pronun": "써니",
-        "example": "It's a sunny day today."
-      },
-      {
-        "word": "rainy",
-        "reading": "",
-        "ko": "비 오는",
-        "pronun": "레이니",
-        "example": "The weather forecast says it will be rainy tomorrow."
+        "example": "Would you like some coffee?"
       },
       {
         "word": "breakfast",
         "reading": "",
         "ko": "아침 식사",
         "pronun": "브렉퍼스트",
-        "example": "What did you have for breakfast?"
+        "example": "I usually have toast for breakfast."
+      },
+      {
+        "word": "sunny",
+        "reading": "",
+        "ko": "햇볕이 나는",
+        "pronun": "써니",
+        "example": "It's a sunny day today."
+      },
+      {
+        "word": "rainy",
+        "reading": "",
+        "ko": "비가 오는",
+        "pronun": "레이니",
+        "example": "Don't forget your umbrella, it's rainy."
+      },
+      {
+        "word": "cloudy",
+        "reading": "",
+        "ko": "흐린",
+        "pronun": "클라우디",
+        "example": "The sky is cloudy and gray."
       }
     ]
   },
@@ -68,56 +68,56 @@
         "reading": "",
         "ko": "예약",
         "pronun": "레저베이션",
-        "example": "I made a hotel reservation for next week."
-      },
-      {
-        "word": "departure",
-        "reading": "",
-        "ko": "출발",
-        "pronun": "디파처",
-        "example": "The departure gate for flight 3B is at the end of the hall."
+        "example": "I made a reservation for a room."
       },
       {
         "word": "check-in",
         "reading": "",
         "ko": "체크인",
-        "pronun": "체크인",
-        "example": "Please proceed to the check-in counter."
+        "pronun": "체킨",
+        "example": "Please check-in at the front desk."
       },
       {
-        "word": "destination",
+        "word": "luggage",
         "reading": "",
-        "ko": "목적지",
-        "pronun": "데스티네이션",
-        "example": "Our final destination is Paris."
+        "ko": "짐",
+        "pronun": "러기지",
+        "example": "My luggage is on the carousel."
+      },
+      {
+        "word": "boarding pass",
+        "reading": "",
+        "ko": "탑승권",
+        "pronun": "보딩 패스",
+        "example": "I need my boarding pass to get on the plane."
+      },
+      {
+        "word": "gate",
+        "reading": "",
+        "ko": "탑승구",
+        "pronun": "게이트",
+        "example": "Our flight departs from gate 12."
       },
       {
         "word": "turn left",
         "reading": "",
         "ko": "좌회전",
         "pronun": "턴 레프트",
-        "example": "Turn left at the next corner."
-      },
-      {
-        "word": "bill",
-        "reading": "",
-        "ko": "계산서",
-        "pronun": "빌",
-        "example": "Can I have the bill, please?"
+        "example": "Turn left at the next intersection."
       },
       {
         "word": "menu",
         "reading": "",
         "ko": "메뉴",
         "pronun": "메뉴",
-        "example": "Here is the menu for tonight."
+        "example": "Can I see the menu, please?"
       },
       {
-        "word": "customs",
+        "word": "bill",
         "reading": "",
-        "ko": "세관",
-        "pronun": "커스텀즈",
-        "example": "You need to declare items in customs."
+        "ko": "계산서",
+        "pronun": "빌",
+        "example": "Could we have the bill now?"
       }
     ]
   },
@@ -127,30 +127,44 @@
       {
         "word": "cycling",
         "reading": "",
-        "ko": "자전거 타기",
+        "ko": "사이클링, 자전거 타기",
         "pronun": "사이클링",
-        "example": "I enjoy cycling in the park every weekend."
+        "example": "I enjoy cycling on the weekends."
       },
       {
         "word": "camping",
         "reading": "",
-        "ko": "캠핑",
+        "ko": "캠핑, 야영",
         "pronun": "캠핑",
-        "example": "Camping is a great way to connect with nature."
+        "example": "We are planning a camping trip next month."
       },
       {
         "word": "hiking",
         "reading": "",
-        "ko": "하이킹",
+        "ko": "하이킹, 등산",
         "pronun": "하이킹",
-        "example": "We went hiking in the mountains during our vacation."
+        "example": "Hiking in the mountains is a great way to exercise."
       },
       {
         "word": "kayaking",
         "reading": "",
         "ko": "카약 타기",
-        "pronun": "카약킹",
-        "example": "Kayaking on the lake was a peaceful experience."
+        "pronun": "카야킹",
+        "example": "Kayaking on the lake was very peaceful."
+      },
+      {
+        "word": "fishing",
+        "reading": "",
+        "ko": "낚시",
+        "pronun": "피싱",
+        "example": "He learned fishing from his grandfather."
+      },
+      {
+        "word": "photography",
+        "reading": "",
+        "ko": "사진 촬영",
+        "pronun": "포토그래피",
+        "example": "Outdoor photography is her favorite hobby."
       },
       {
         "word": "rock climbing",
@@ -160,25 +174,11 @@
         "example": "Rock climbing requires strength and balance."
       },
       {
-        "word": "fishing",
-        "reading": "",
-        "ko": "낚시",
-        "pronun": "피싱",
-        "example": "My father taught me how to go fishing."
-      },
-      {
         "word": "stargazing",
         "reading": "",
         "ko": "별 보기",
         "pronun": "스타게이징",
-        "example": "Stargazing on a clear night is magical."
-      },
-      {
-        "word": "bird watching",
-        "reading": "",
-        "ko": "새 관찰",
-        "pronun": "버드 워칭",
-        "example": "Bird watching can be a very relaxing hobby."
+        "example": "Stargazing is best done away from city lights."
       }
     ]
   },
@@ -188,16 +188,16 @@
       {
         "word": "agenda",
         "reading": "",
-        "ko": "의제",
+        "ko": "회의 안건",
         "pronun": "아젠다",
-        "example": "The meeting agenda was sent out yesterday."
+        "example": "Please send out the agenda before the meeting."
       },
       {
         "word": "minutes",
         "reading": "",
         "ko": "회의록",
         "pronun": "미닛츠",
-        "example": "Please take minutes during the discussion."
+        "example": "I will take the minutes of today's meeting."
       },
       {
         "word": "feedback",
@@ -207,39 +207,39 @@
         "example": "I need your feedback on this project."
       },
       {
+        "word": "constructive",
+        "reading": "",
+        "ko": "건설적인",
+        "pronun": "컨스트럭티브",
+        "example": "Your feedback was very constructive."
+      },
+      {
         "word": "presentation",
         "reading": "",
         "ko": "발표",
         "pronun": "프레젠테이션",
-        "example": "She gave a great presentation."
+        "example": "She will give a presentation tomorrow."
       },
       {
-        "word": "venue",
+        "word": "visual aids",
         "reading": "",
-        "ko": "장소",
-        "pronun": "베뉴",
-        "example": "What is the venue for the conference?"
-      },
-      {
-        "word": "delegate",
-        "reading": "",
-        "ko": "대표",
-        "pronun": "델리게이트",
-        "example": "He will delegate the task to his assistant."
-      },
-      {
-        "word": "action item",
-        "reading": "",
-        "ko": "실행 항목",
-        "pronun": "액션 아이템",
-        "example": "Let's list the action items from this meeting."
+        "ko": "시각 자료",
+        "pronun": "비주얼 에이즈",
+        "example": "Use visual aids to make your presentation engaging."
       },
       {
         "word": "Q&A",
         "reading": "",
         "ko": "질의응답",
         "pronun": "큐앤에이",
-        "example": "There will be a Q&A session after the presentation."
+        "example": "We'll have a Q&A session after the presentation."
+      },
+      {
+        "word": "follow-up",
+        "reading": "",
+        "ko": "후속 조치",
+        "pronun": "팔로우업",
+        "example": "Let's discuss the follow-up actions."
       }
     ]
   },
@@ -249,72 +249,58 @@
       {
         "speaker": "A",
         "text": "Good morning!",
-        "reading": "구드 모닝!",
-        "ko": "좋은 아침이에요!",
+        "reading": "",
+        "ko": "좋은 아침입니다!",
         "pronun": "구드 모닝!"
       },
       {
         "speaker": "B",
-        "text": "Good morning. It's a nice day.",
-        "reading": "구드 모닝. 잇츠 어 나이스 데이.",
-        "ko": "좋은 아침이에요. 날씨 좋네요.",
-        "pronun": "구드 모닝 잇츠 어 나이스 데이"
+        "text": "Good morning. How are you?",
+        "reading": "",
+        "ko": "좋은 아침입니다. 어떻게 지내세요?",
+        "pronun": "구드 모닝. 하우 알 유?"
       },
       {
         "speaker": "A",
-        "text": "Yes, it is. I'm going to the cafe.",
-        "reading": "예스, 잇 이즈. 아임 고잉 투 더 카페.",
-        "ko": "네, 그렇네요. 카페에 갈 거예요.",
-        "pronun": "예스 잇 이즈 아임 고잉 투 더 카페"
+        "text": "I'm fine, thank you. And you?",
+        "reading": "",
+        "ko": "잘 지내요, 감사합니다. 당신은요?",
+        "pronun": "아임 파인, 땡큐. 앤드 유?"
       },
       {
         "speaker": "B",
-        "text": "Oh, what are you getting?",
-        "reading": "오, 왓 아 유 게팅?",
-        "ko": "오, 뭐 주문할 거예요?",
-        "pronun": "오 왓 아 유 게팅"
+        "text": "I'm good. It's a nice day.",
+        "reading": "",
+        "ko": "저는 좋아요. 날씨가 좋네요.",
+        "pronun": "아임 굿. 잇츠 어 나이스 데이."
       },
       {
         "speaker": "A",
-        "text": "I want a coffee and a croissant.",
-        "reading": "아이 원트 어 커피 앤 어 크루아상.",
-        "ko": "커피랑 크루아상 먹고 싶어요.",
-        "pronun": "아이 원트 어 커피 앤 어 크루아상"
+        "text": "Yes, the weather is great.",
+        "reading": "",
+        "ko": "네, 날씨가 정말 좋아요.",
+        "pronun": "예스, 더 웨더 이즈 그레이트."
       },
       {
         "speaker": "B",
-        "text": "That sounds good. It's a little cold today.",
-        "reading": "댓 사운즈 굿. 잇츠 어 리틀 콜드 투데이.",
-        "ko": "맛있겠네요. 오늘 좀 춥네요.",
-        "pronun": "댓 사운즈 굿 잇츠 어 리틀 콜드 투데이"
+        "text": "Shall we go to a cafe?",
+        "reading": "",
+        "ko": "카페에 갈까요?",
+        "pronun": "셜 위 고 투 어 카페?"
       },
       {
         "speaker": "A",
-        "text": "Yes, I need a warm drink.",
-        "reading": "예스, 아이 니드 어 웜 드링크.",
-        "ko": "네, 따뜻한 음료가 필요해요.",
-        "pronun": "예스 아이 니드 어 웜 드링크"
+        "text": "That's a good idea. I want coffee.",
+        "reading": "",
+        "ko": "좋은 생각이에요. 커피 마시고 싶어요.",
+        "pronun": "댓츠 어 굿 아이디어. 아이 원트 커피."
       },
       {
         "speaker": "B",
-        "text": "Me too. Enjoy your coffee!",
-        "reading": "미 투. 엔조이 유어 커피!",
-        "ko": "저도요. 커피 맛있게 드세요!",
-        "pronun": "미 투 엔조이 유어 커피"
-      },
-      {
-        "speaker": "A",
-        "text": "Thank you! See you later.",
-        "reading": "땡큐! 씨 유 레이터.",
-        "ko": "감사합니다! 나중에 봐요.",
-        "pronun": "땡큐 씨 유 레이터"
-      },
-      {
-        "speaker": "B",
-        "text": "Bye!",
-        "reading": "바이!",
-        "ko": "안녕히 가세요!",
-        "pronun": "바이"
+        "text": "Me too. Let's go now.",
+        "reading": "",
+        "ko": "저도요. 지금 가요.",
+        "pronun": "미 투. 렛츠 고 나우."
       }
     ]
   },
@@ -326,56 +312,56 @@
         "text": "Hello. I have a reservation.",
         "reading": "",
         "ko": "안녕하세요. 예약했습니다.",
-        "pronun": "헬로. 아이 해브 어 리저베이션."
+        "pronun": "헬로우. 아이 해브 어 리저베이션."
       },
       {
         "speaker": "B",
-        "text": "Welcome. What is your name?",
+        "text": "Welcome. What is your name, please?",
         "reading": "",
-        "ko": "어서 오세요. 성함이 어떻게 되세요?",
-        "pronun": "웰컴. 왓 이즈 유어 네임?"
+        "ko": "어서 오세요. 성함이 어떻게 되시나요?",
+        "pronun": "웰컴. 왓 이즈 유어 네임, 플리즈?"
       },
       {
         "speaker": "A",
-        "text": "My name is Kim.",
+        "text": "My name is Minjun Park.",
         "reading": "",
-        "ko": "제 이름은 김입니다.",
-        "pronun": "마이 네임 이즈 김."
+        "ko": "제 이름은 박민준입니다.",
+        "pronun": "마이 네임 이즈 민준 박."
       },
       {
         "speaker": "B",
-        "text": "Thank you. Here is your key.",
+        "text": "Thank you. Here is your room key.",
         "reading": "",
-        "ko": "감사합니다. 여기 열쇠입니다.",
-        "pronun": "땡큐. 히어 이즈 유어 키."
+        "ko": "감사합니다. 여기 방 열쇠입니다.",
+        "pronun": "땡큐. 히어 이즈 유어 룸 키."
       },
       {
         "speaker": "A",
-        "text": "Where is the train station?",
+        "text": "Where is the elevator?",
         "reading": "",
-        "ko": "기차역이 어디인가요?",
-        "pronun": "웨어 이즈 더 트레인 스테이션?"
+        "ko": "엘리베이터가 어디인가요?",
+        "pronun": "웨어 이즈 더 엘리베이터?"
       },
       {
         "speaker": "B",
-        "text": "Turn left at the corner.",
+        "text": "It's down the hall, on the left.",
         "reading": "",
-        "ko": "모퉁이에서 왼쪽으로 도세요.",
-        "pronun": "턴 레프트 앳 더 코너."
+        "ko": "복도 끝에서 왼쪽입니다.",
+        "pronun": "잇츠 다운 더 홀, 온 더 레프트."
       },
       {
         "speaker": "A",
-        "text": "I would like a coffee.",
+        "text": "Thank you very much.",
         "reading": "",
-        "ko": "커피 한 잔 주세요.",
-        "pronun": "아이 우드 라이크 어 커피."
+        "ko": "정말 감사합니다.",
+        "pronun": "땡큐 베리 머치."
       },
       {
         "speaker": "B",
-        "text": "Coming right up.",
+        "text": "You're welcome. Enjoy your stay.",
         "reading": "",
-        "ko": "바로 가져다 드릴게요.",
-        "pronun": "커밍 라이트 업."
+        "ko": "천만에요. 즐거운 시간 보내세요.",
+        "pronun": "유어 웰컴. 인조이 유어 스테이."
       }
     ]
   },
@@ -384,134 +370,127 @@
     "lines": [
       {
         "speaker": "A",
-        "text": "Hi John. What do you do in your free time?",
+        "text": "Hello! What do you like to do in your free time?",
         "reading": "",
-        "ko": "안녕 존. 쉬는 시간에 뭐 하세요?",
-        "pronun": "하이 존. 왓 두 유 두 인 유어 프리 타임?"
+        "ko": "안녕하세요! 여가 시간에 무엇을 하는 것을 좋아하세요?",
+        "pronun": "헬로우! 왓 두 유 라이크 투 두 인 요 프리 타임?"
       },
       {
         "speaker": "B",
-        "text": "Hi Sarah. I like cycling a lot.",
+        "text": "Hi! I like cycling. It's very fun.",
         "reading": "",
-        "ko": "안녕 사라. 나는 자전거 타는 것을 아주 좋아해.",
-        "pronun": "하이 사라. 아이 라이크 사이클링 어 랏."
+        "ko": "안녕하세요! 저는 자전거 타는 것을 좋아해요. 정말 재미있어요.",
+        "pronun": "하이! 아이 라이크 사이클링. 잇츠 베리 펀."
       },
       {
         "speaker": "A",
-        "text": "Oh, cycling? That sounds fun.",
+        "text": "Oh, cycling is nice. Do you go far?",
         "reading": "",
-        "ko": "오, 자전거 타기? 재미있겠네.",
-        "pronun": "오, 사이클링? 댓 사운즈 펀."
+        "ko": "오, 자전거 타기 좋네요. 멀리 가세요?",
+        "pronun": "오, 사이클링 이즈 나이스. 두 유 고 파?"
       },
       {
         "speaker": "B",
-        "text": "Yes, I go cycling every weekend.",
+        "text": "Sometimes. I also like camping.",
         "reading": "",
-        "ko": "응, 나는 매주 주말마다 자전거 타러 가.",
-        "pronun": "예스, 아이 고 사이클링 에브리 위크엔드."
+        "ko": "가끔요. 저는 캠핑도 좋아해요.",
+        "pronun": "섬타임즈. 아이 올소 라이크 캠핑."
       },
       {
         "speaker": "A",
-        "text": "Do you go alone?",
+        "text": "Camping! That sounds like an adventure.",
         "reading": "",
-        "ko": "혼자 가세요?",
-        "pronun": "두 유 고 얼론?"
+        "ko": "캠핑! 모험처럼 들리네요.",
+        "pronun": "캠핑! 댓 사운즈 라이크 언 어드벤처."
       },
       {
         "speaker": "B",
-        "text": "Sometimes. Sometimes I go camping with friends.",
+        "text": "Yes, it is. I enjoy being outdoors.",
         "reading": "",
-        "ko": "가끔. 가끔 친구들이랑 캠핑도 가.",
-        "pronun": "썸타임즈. 썸타임즈 아이 고 캠핑 윗 프렌즈."
+        "ko": "네, 맞아요. 저는 야외 활동을 즐겨요.",
+        "pronun": "예스, 잇 이즈. 아이 인조이 빙 아웃도어즈."
       },
       {
         "speaker": "A",
-        "text": "Camping? I love camping too!",
+        "text": "Me too! Outdoor activities are healthy.",
         "reading": "",
-        "ko": "캠핑? 나도 캠핑 아주 좋아해!",
-        "pronun": "캠핑? 아이 러브 캠핑 투!"
+        "ko": "저도요! 야외 활동은 건강에 좋아요.",
+        "pronun": "미 투! 아웃도어 액티비티즈 아 헬씨."
       },
       {
         "speaker": "B",
-        "text": "It's great to be outdoors.",
+        "text": "Definitely. We should go cycling together sometime.",
         "reading": "",
-        "ko": "야외 활동은 정말 좋아.",
-        "pronun": "잇츠 그레이트 투 비 아웃도어즈."
-      },
-      {
-        "speaker": "A",
-        "text": "Yes, the fresh air is good.",
-        "reading": "",
-        "ko": "응, 신선한 공기가 좋지.",
-        "pronun": "예스, 더 프레쉬 에어 이즈 굿."
-      },
-      {
-        "speaker": "B",
-        "text": "What about you? What are your hobbies?",
-        "reading": "",
-        "ko": "너는 어때? 취미가 뭐야?",
-        "pronun": "왓 어바웃 유? 왓 아 유어 하비스?"
+        "ko": "확실히요. 언젠가 같이 자전거 타러 가요.",
+        "pronun": "데피니틀리. 위 슈드 고 사이클링 투게더 섬타임."
       }
     ]
   },
-  "en_daily_daily": {
+  "en_beginner_work": {
     "type": "script",
     "lines": [
       {
         "speaker": "A",
-        "text": "Morning! Did you sleep well?",
-        "reading": "",
-        "ko": "좋은 아침이에요! 잘 잤어요?",
-        "pronun": "모닝! 디쥬 슬립 웰?"
+        "text": "Hello, Mr. Kim. Are you ready for the meeting?",
+        "reading": "Hello, Mr. Kim. Are you ready for the meeting?",
+        "ko": "김 부장님, 안녕하세요. 회의 준비되셨나요?",
+        "pronun": "헬로, 미스터 김. 아유 레디 포 더 미링?"
       },
       {
         "speaker": "B",
-        "text": "Yeah, pretty well, thanks. You?",
-        "reading": "",
-        "ko": "네, 꽤 잘 잤어요, 고마워요. 당신은요?",
-        "pronun": "예, 프리티 웰, 땡스. 유?"
+        "text": "Yes, I am. I have my presentation notes.",
+        "reading": "Yes, I am. I have my presentation notes.",
+        "ko": "네, 준비됐습니다. 제 발표 자료가 있습니다.",
+        "pronun": "예스, 아이 엠. 아이 햅 마이 프레젠테이션 노츠."
       },
       {
         "speaker": "A",
-        "text": "Me too. I just got back from a walk. It's a bit chilly today.",
-        "reading": "",
-        "ko": "저도요. 방금 산책하고 왔어요. 오늘 좀 쌀쌀하네요.",
-        "pronun": "미 투. 아이 저스트 갓 백 프롬 어 워크. 잇츠 어 비트 칠리 투데이."
+        "text": "Good. We will start in five minutes.",
+        "reading": "Good. We will start in five minutes.",
+        "ko": "좋습니다. 5분 후에 시작하겠습니다.",
+        "pronun": "굿. 위 윌 스타트 인 파이브 미닛츠."
       },
       {
         "speaker": "B",
-        "text": "Oh, really? I was thinking of going to that new cafe.",
-        "reading": "",
-        "ko": "오, 정말요? 그 새 카페에 가볼까 생각 중이었어요.",
-        "pronun": "오, 릴리? 아이 워즈 씽킹 오브 고잉 투 댓 뉴 카페."
+        "text": "Okay. What is the main topic today?",
+        "reading": "Okay. What is the main topic today?",
+        "ko": "알겠습니다. 오늘의 주요 주제는 무엇인가요?",
+        "pronun": "오케이. 왓 이즈 더 메인 토픽 투데이?"
       },
       {
         "speaker": "A",
-        "text": "That sounds nice. What's the weather like there?",
-        "reading": "",
-        "ko": "좋은데요. 거기 날씨는 어때요?",
-        "pronun": "댓 사운즈 나이스. 왓츠 더 웨더 라이크 데어?"
+        "text": "It's about the new project feedback.",
+        "reading": "It's about the new project feedback.",
+        "ko": "새로운 프로젝트 피드백에 관한 것입니다.",
+        "pronun": "잇츠 어바웃 더 뉴 프로젝트 피드백."
       },
       {
         "speaker": "B",
-        "text": "It looks partly cloudy, but not too cold, I think.",
-        "reading": "",
-        "ko": "구름 조금 낀 것 같은데, 아주 춥지는 않을 것 같아요.",
-        "pronun": "잇 룩스 파틀리 클라우디, 벗 낫 투 투 쿨드, 아이 씽크."
+        "text": "I see. I will listen carefully.",
+        "reading": "I see. I will listen carefully.",
+        "ko": "네, 그렇군요. 주의 깊게 듣겠습니다.",
+        "pronun": "아이 씨. 아이 윌 리슨 케어풀리."
       },
       {
         "speaker": "A",
-        "text": "Okay, maybe I'll join you then. Do you want coffee?",
-        "reading": "",
-        "ko": "좋아요, 그럼 같이 갈지도 모르겠네요. 커피 원해요?",
-        "pronun": "오케이, 메이비 아이 윌 조인 유 덴. 두 유 원트 커피?"
+        "text": "After the meeting, can you give me your thoughts?",
+        "reading": "After the meeting, can you give me your thoughts?",
+        "ko": "회의 후에, 당신의 생각을 제게 말해줄 수 있나요?",
+        "pronun": "애프터 더 미링, 캔 유 기브 미 유어 쏘츠?"
       },
       {
         "speaker": "B",
-        "text": "Definitely! A hot latte would be perfect.",
-        "reading": "",
-        "ko": "당연하죠! 따뜻한 라떼가 딱 좋을 것 같아요.",
-        "pronun": "데피닛리! 어 핫 라떼 우드 비 퍼펙트."
+        "text": "Of course. I will share my honest feedback.",
+        "reading": "Of course. I will share my honest feedback.",
+        "ko": "물론입니다. 솔직한 피드백을 공유하겠습니다.",
+        "pronun": "오브 코스. 아이 윌 쉐어 마이 오네스트 피드백."
+      },
+      {
+        "speaker": "A",
+        "text": "Thank you, Mr. Kim. That is very helpful.",
+        "reading": "Thank you, Mr. Kim. That is very helpful.",
+        "ko": "감사합니다, 김 부장님. 아주 도움이 됩니다.",
+        "pronun": "땡큐, 미스터 김. 댓 이즈 베리 헬프풀."
       }
     ]
   },
@@ -523,49 +502,63 @@
         "text": "Excuse me, I'd like to check in, please.",
         "reading": "",
         "ko": "실례합니다, 체크인하고 싶습니다.",
-        "pronun": "엑스큐즈 미, 아이드 라이크 투 체크 인, 플리즈."
+        "pronun": "익스큐즈 미, 아이드 라이크 투 체크 인, 플리즈."
       },
       {
         "speaker": "B",
-        "text": "Certainly. Do you have a reservation?",
+        "text": "Certainly. May I have your name and reservation number?",
         "reading": "",
-        "ko": "네, 물론입니다. 예약하셨나요?",
-        "pronun": "서튼리. 두 유 해브 어 레저베이션?"
+        "ko": "그럼요. 성함과 예약 번호를 알려주시겠어요?",
+        "pronun": "써튼니. 메이 아이 해브 유어 네임 앤드 레저베이션 넘버?"
       },
       {
         "speaker": "A",
-        "text": "Yes, under the name Kim Min-jun.",
+        "text": "My name is Kim Minjun, and the reservation number is H-1234.",
         "reading": "",
-        "ko": "네, 김민준이라는 이름으로요.",
-        "pronun": "예스, 언더 더 네임 킴 민 준."
+        "ko": "제 이름은 김민준이고, 예약 번호는 H-1234입니다.",
+        "pronun": "마이 네임 이즈 김민준, 앤드 더 레저베이션 넘버 이즈 H-1234."
       },
       {
         "speaker": "B",
-        "text": "Ah, yes, Mr. Kim. Your room is on the fifth floor.",
+        "text": "Thank you. Your room is on the third floor. Here's your key card.",
         "reading": "",
-        "ko": "아, 네, 김 선생님. 방은 5층입니다.",
-        "pronun": "아, 예스, 미스터 킴. 유어 룸 이즈 온 더 피프스 플로어."
+        "ko": "감사합니다. 방은 3층에 있습니다. 여기 열쇠 카드입니다.",
+        "pronun": "떙큐. 유어 룸 이즈 온 더 써드 플로어. 히어리즈 유어 키 카드."
       },
       {
         "speaker": "A",
-        "text": "Great, thank you. Could you tell me how to get to the nearest subway station?",
+        "text": "Great, thanks. Where is the nearest subway station?",
         "reading": "",
-        "ko": "좋습니다, 감사합니다. 가장 가까운 지하철역으로 가는 길을 알려주시겠어요?",
-        "pronun": "그레이트, 땡큐. 쿠드 유 텔 미 하우 투 겟 투 더 니어리스트 서브웨이 스테이션?"
+        "ko": "좋아요, 감사합니다. 가장 가까운 지하철역은 어디인가요?",
+        "pronun": "그뤠잇, 떙스. 웨얼 이즈 더 니어리스트 써브웨이 스테이션?"
       },
       {
         "speaker": "B",
-        "text": "Of course. Turn left out of the hotel, and it's about a five-minute walk.",
+        "text": "It's about a five-minute walk. Go straight down this street, and turn left at the big intersection.",
         "reading": "",
-        "ko": "물론이죠. 호텔에서 나와 왼쪽으로 가시면, 5분 정도 걸립니다.",
-        "pronun": "오브 코스. 턴 레프트 아웃 오브 더 호텔, 앤드 잇츠 어바웃 어 파이브-미닛 워크."
+        "ko": "도보로 5분 정도 걸립니다. 이 길을 따라 쭉 직진하시다가 큰 교차로에서 좌회전하세요.",
+        "pronun": "이츠 어바웃 어 파이브-미닛 워크. 고우 스트레이트 다운 디스 스트릿, 앤드 턴 레프트 앳 더 빅 인터섹션."
       },
       {
         "speaker": "A",
-        "text": "Okay, thank you very much.",
+        "text": "Okay, straight and then left. Got it. And could you recommend a good local restaurant?",
         "reading": "",
-        "ko": "네, 정말 감사합니다.",
-        "pronun": "오케이, 땡큐 베리 머치."
+        "ko": "알겠습니다. 직진 후 좌회전. 이해했어요. 그리고 괜찮은 현지 식당 좀 추천해주시겠어요?",
+        "pronun": "오케이, 스트레이트 앤드 덴 레프트. 갓 잇. 앤드 쿠드 유 레커멘드 어 굿 로컬 레스토랑?"
+      },
+      {
+        "speaker": "B",
+        "text": "Certainly. There's a great Korean BBQ place just around the corner.",
+        "reading": "",
+        "ko": "물론입니다. 바로 코너 돌면 훌륭한 한국식 바비큐 집이 있습니다.",
+        "pronun": "써튼니. 데어리즈 어 그뤠잇 코리언 비비큐 플레이스 저스트 어라운드 더 코너."
+      },
+      {
+        "speaker": "A",
+        "text": "Sounds delicious! Thank you for your help.",
+        "reading": "",
+        "ko": "맛있겠네요! 도와주셔서 감사합니다.",
+        "pronun": "사운즈 딜리셔스! 땡큐 포 유어 헬프."
       },
       {
         "speaker": "B",
@@ -573,353 +566,67 @@
         "reading": "",
         "ko": "천만에요. 즐거운 시간 보내세요!",
         "pronun": "유어 웰컴. 인조이 유어 스테이!"
-      },
-      {
-        "speaker": "A",
-        "text": "Excuse me, I'd like to order a coffee and a pastry.",
-        "reading": "",
-        "ko": "실례합니다, 커피와 페이스트리 하나 주문하고 싶습니다.",
-        "pronun": "엑스큐즈 미, 아이드 라이크 투 오더 어 커피 앤 어 페이스트리."
-      },
-      {
-        "speaker": "B",
-        "text": "Certainly. What kind of coffee would you like?",
-        "reading": "",
-        "ko": "네, 물론입니다. 어떤 종류의 커피를 원하시나요?",
-        "pronun": "서튼리. 왓 카인드 오브 커피 우드 유 라이크?"
       }
     ]
   },
-  "en_daily_hobby": {
+  "en_daily_work": {
     "type": "script",
     "lines": [
       {
         "speaker": "A",
-        "text": "Hey, what have you been up to lately?",
+        "text": "Hey, did you have a chance to review the presentation slides I sent over yesterday?",
         "reading": "",
-        "ko": "요즘 뭐하고 지내세요?",
-        "pronun": "헤이, 왓 해브 유 빈 업 투 레이틀리?"
+        "ko": "어제 제가 보낸 발표 자료 검토할 시간 있었어요?",
+        "pronun": "헤이, 디쥬 해브 어 찬스 투 리뷰 더 프레젠테이션 슬라이즈 아이 센트 오버 예스터데이?"
       },
       {
         "speaker": "B",
-        "text": "Oh, not much. Just been enjoying the nice weather.",
+        "text": "Yeah, I did. They look really polished. Good job.",
         "reading": "",
-        "ko": "아, 별거 없어요. 그냥 좋은 날씨를 즐기고 있었죠.",
-        "pronun": "오, 낫 머치. 저스트 빈 인조잉 더 나이스 웨더."
+        "ko": "네, 봤어요. 정말 깔끔해 보이네요. 잘 하셨어요.",
+        "pronun": "예, 아이 디드. 데이 룩 리얼리 폴리쉬드. 굿 잡."
       },
       {
         "speaker": "A",
-        "text": "Me too! I've been doing a lot of cycling.",
+        "text": "Thanks! I'm a little nervous about the Q&A session though.",
         "reading": "",
-        "ko": "저도요! 저는 자전거를 많이 타고 있어요.",
-        "pronun": "미 투! 아이브 빈 두잉 어 랏 오브 사이클링."
+        "ko": "감사합니다! 그래도 질의응답 시간이 좀 긴장되네요.",
+        "pronun": "땡스! 아이 엠 어 리틀 너버스 어바웃 더 큐앤에이 세션 도."
       },
       {
         "speaker": "B",
-        "text": "Cycling? That sounds fun! Where do you usually go?",
+        "text": "Don't worry, you'll do great. We can go over some potential questions after this meeting.",
         "reading": "",
-        "ko": "자전거 타기요? 재밌겠네요! 보통 어디로 가세요?",
-        "pronun": "사이클링? 댓 사운즈 펀! 웨어 두 유 유주얼리 고?"
+        "ko": "걱정 마세요, 잘 하실 거예요. 이 회의 끝나고 예상 질문 몇 가지 검토해 볼 수 있어요.",
+        "pronun": "돈 워리, 유 윌 두 그레이트. 위 캔 고 오버 썸 포텐셜 퀘스천스 애프터 디스 미팅."
       },
       {
         "speaker": "A",
-        "text": "I like riding along the river path. It's really peaceful.",
+        "text": "That would be really helpful. I also wanted to ask for your feedback on the project proposal.",
         "reading": "",
-        "ko": "강변 도로를 따라 타는 걸 좋아해요. 정말 평화롭거든요.",
-        "pronun": "아이 라잌 라이딩 얼롱 더 리버 패스. 잇츠 리얼리 피스풀."
+        "ko": "정말 도움이 될 것 같아요. 프로젝트 제안서에 대한 피드백도 요청하고 싶었어요.",
+        "pronun": "댓 우드 비 리얼리 헬프풀. 아이 올소 원티드 투 애스크 포 유어 피드백 온 더 프로젝트 프로포설."
       },
       {
         "speaker": "B",
-        "text": "That's a great idea. I've been thinking about picking up a hobby like that.",
+        "text": "Okay, I'll give you some constructive criticism. Overall, it's a solid plan.",
         "reading": "",
-        "ko": "좋은 생각이네요. 저도 그런 취미를 가져볼까 생각 중이었어요.",
-        "pronun": "댓츠 어 그레이트 아이디어. 아이브 빈 씽킹 어바웃 피킹 업 어 하비 라이크 댓."
+        "ko": "네, 건설적인 비판을 좀 해 드릴게요. 전반적으로, 괜찮은 계획이에요.",
+        "pronun": "오케이, 아이 윌 기브 유 썸 컨스트럭티브 크리티시즘. 오버올, 잇츠 어 솔리드 플랜."
       },
       {
         "speaker": "A",
-        "text": "You should! It's a good way to get some exercise and clear your head.",
+        "text": "That's good to hear. I'm open to any suggestions for improvement.",
         "reading": "",
-        "ko": "꼭 그래 보세요! 운동도 되고 머리도 식힐 수 있는 좋은 방법이에요.",
-        "pronun": "유 슈드! 잇츠 어 굿 웨이 투 겟 섬 엑서사이즈 앤 클리어 유어 헤드."
+        "ko": "듣기 좋네요. 개선을 위한 어떤 제안이든 환영입니다.",
+        "pronun": "댓츠 굿 투 히어. 아이 엠 오픈 투 애니 서제스천스 포 임프루브먼트."
       },
       {
         "speaker": "B",
-        "text": "Maybe I will. Do you ever go camping too?",
+        "text": "We should schedule a follow-up meeting to discuss the next steps in detail.",
         "reading": "",
-        "ko": "그럴지도 몰라요. 혹시 캠핑도 가세요?",
-        "pronun": "메이비 아이 윌. 두 유 에버 고 캠핑 투?"
-      },
-      {
-        "speaker": "A",
-        "text": "Yes, I love camping! Especially in the mountains.",
-        "reading": "",
-        "ko": "네, 캠핑 정말 좋아해요! 특히 산에서요.",
-        "pronun": "예스, 아이 러브 캠핑! 에스페셜리 인 더 마운틴스."
-      },
-      {
-        "speaker": "B",
-        "text": "Oh, cool! I've always wanted to try camping.",
-        "reading": "",
-        "ko": "오, 멋지네요! 저도 캠핑을 꼭 해보고 싶었어요.",
-        "pronun": "오, 쿨! 아이브 올웨이즈 원티드 투 트라이 캠핑."
-      }
-    ]
-  },
-  "en_business_daily": {
-    "type": "script",
-    "lines": [
-      {
-        "speaker": "A",
-        "text": "Good morning! I hope you had a restful night.",
-        "reading": "",
-        "ko": "좋은 아침입니다! 편안한 밤 보내셨기를 바랍니다.",
-        "pronun": "굿모닝! 아이 호프 유 햅 어 레스트풀 나잇."
-      },
-      {
-        "speaker": "B",
-        "text": "Good morning to you too. Yes, thank you, it was quite peaceful.",
-        "reading": "",
-        "ko": "당신에게도 좋은 아침입니다. 네, 감사합니다. 아주 평화로웠습니다.",
-        "pronun": "굿모닝 투 유 투. 예스, 땡큐, 잇 워즈 콰이트 피스풀."
-      },
-      {
-        "speaker": "A",
-        "text": "Excellent. I'm heading out for my usual morning walk.",
-        "reading": "",
-        "ko": "훌륭하네요. 저는 평소처럼 아침 산책을 하러 나갈 예정입니다.",
-        "pronun": "엑셀런트. 아임 헤딩 아웃 포 마이 유주얼 모닝 워크."
-      },
-      {
-        "speaker": "B",
-        "text": "Oh, that's a great habit. I might stop by the cafe afterwards for a coffee.",
-        "reading": "",
-        "ko": "오, 좋은 습관이시네요. 저는 그 후에 카페에 들러 커피를 한 잔 할지도 모릅니다.",
-        "pronun": "오, 댓츠 어 그레이트 해빗. 아이 마이트 스탑 바이 더 카페 애프터워즈 포 어 커피."
-      },
-      {
-        "speaker": "A",
-        "text": "The weather seems quite agreeable today, doesn't it?",
-        "reading": "",
-        "ko": "오늘 날씨가 꽤 선선하네요, 그렇지 않나요?",
-        "pronun": "더 웨더 심즈 콰이트 어그리블 투데이, 더즌트 잇?"
-      },
-      {
-        "speaker": "B",
-        "text": "Indeed. A touch of coolness in the air, perfect for an outdoor activity.",
-        "reading": "",
-        "ko": "정말 그렇습니다. 약간의 서늘함이 공기 중에 있어 야외 활동에 완벽합니다.",
-        "pronun": "인디드. 어 터치 오브 쿨니스 인 더 에어, 퍼펙트 포 언 아웃도어 액티비티."
-      },
-      {
-        "speaker": "A",
-        "text": "I agree completely. Perhaps I'll see you at the cafe then?",
-        "reading": "",
-        "ko": "완전히 동의합니다. 그럼 카페에서 뵐 수도 있겠네요?",
-        "pronun": "아이 어그리 컴플리틀리. 퍼haps 아이 윌 씨 유 앳 더 카페 덴?"
-      },
-      {
-        "speaker": "B",
-        "text": "That sounds like a plan. Enjoy your walk!",
-        "reading": "",
-        "ko": "좋은 계획인 것 같습니다. 산책 즐겁게 하세요!",
-        "pronun": "댓 사운즈 라이크 어 플랜. 엔조이 유어 워크!"
-      }
-    ]
-  },
-  "en_business_hobby": {
-    "type": "script",
-    "lines": [
-      {
-        "speaker": "A",
-        "text": "It's been quite a while since I last had the chance to go cycling. How about you?",
-        "reading": "",
-        "ko": "자전거 타러 갈 기회를 가진 게 정말 오랜만이네요. 혹시 당신은 어떠세요?",
-        "pronun": "잇츠 빈 콰잇 어 와일 싱스 아이 라스트 해드 더 찬스 투 고 사이클링. 하우 어바웃 유?"
-      },
-      {
-        "speaker": "B",
-        "text": "I know exactly what you mean. My schedule has been rather demanding lately.",
-        "reading": "",
-        "ko": "무슨 말씀이신지 정확히 알겠습니다. 제 일정이 최근 들어 상당히 빠듯했거든요.",
-        "pronun": "아이 노우 익잭틀리 왓 유 민. 마이 스케줄 해즈 빈 래더 디맨딩 레이틀리."
-      },
-      {
-        "speaker": "A",
-        "text": "Perhaps we could plan an outdoor excursion soon, once things settle down.",
-        "reading": "",
-        "ko": "상황이 좀 정리되면, 곧 야외 활동을 함께 계획해 보는 건 어떨까요?",
-        "pronun": "퍼헵스 위 쿠드 플랜 앤 아웃도어 익스커전 순, 원스 띵스 세틀 다운."
-      },
-      {
-        "speaker": "B",
-        "text": "That sounds like an excellent proposition. I've been contemplating a camping trip.",
-        "reading": "",
-        "ko": "아주 좋은 제안처럼 들립니다. 저도 캠핑 여행을 생각하고 있었거든요.",
-        "pronun": "댓 사운즈 라이크 앤 엑설런트 프로포지션. 아이브 빈 컨템플레이팅 어 캠핑 트립."
-      },
-      {
-        "speaker": "A",
-        "text": "Camping is fantastic! Are you thinking of a particular location or style?",
-        "reading": "",
-        "ko": "캠핑이라니 멋지네요! 혹시 특별히 염두에 둔 장소나 방식이 있으신가요?",
-        "pronun": "캠핑 이즈 판태스틱! 아 유 씽킹 오브 어 파티큘러 로케이션 오어 스타일?"
-      },
-      {
-        "speaker": "B",
-        "text": "I'm rather open to suggestions. Somewhere with good hiking trails would be ideal.",
-        "reading": "",
-        "ko": "저는 제안에 대해 상당히 열려 있습니다. 하이킹 코스가 좋은 곳이면 이상적일 것 같습니다.",
-        "pronun": "아임 래더 오픈 투 서제스쳘스. 섬웨어 위드 굿 하이킹 트레일스 우드 비 아이디얼."
-      },
-      {
-        "speaker": "A",
-        "text": "Understood. We could perhaps consider a national park, they often have excellent facilities.",
-        "reading": "",
-        "ko": "이해합니다. 아마 국립공원을 고려해 볼 수 있겠네요, 종종 훌륭한 시설을 갖추고 있거든요.",
-        "pronun": "언더스투드. 위 쿠드 퍼헵스 컨시더 어 내셔널 파크, 데이 오픈 해브 엑설런트 팔래티스."
-      },
-      {
-        "speaker": "B",
-        "text": "That's a prudent idea. I'll do some preliminary research on potential venues.",
-        "reading": "",
-        "ko": "그것 참 현명한 생각이네요. 제가 잠재적인 장소들에 대해 사전 조사를 좀 해보겠습니다.",
-        "pronun": "댓츠 어 프루던트 아이디얼. 아이일 두 섬 프리리머너리 리서취 온 포텐셜 베뉴즈."
-      },
-      {
-        "speaker": "A",
-        "text": "Splendid. I look forward to hearing your findings and collaborating on this.",
-        "reading": "",
-        "ko": "훌륭합니다. 당신의 조사 결과를 듣고 이 일을 협력하여 진행하는 것을 고대하겠습니다.",
-        "pronun": "스플렌디드. 아이 룩 포워드 투 히어링 유어 파인딩스 앤드 콜라보레이팅 온 디스."
-      },
-      {
-        "speaker": "B",
-        "text": "Likewise. It will be a welcome respite from our usual professional routines.",
-        "reading": "",
-        "ko": "저도 마찬가지입니다. 우리의 평소 직업적 일상에서 반가운 휴식이 될 것입니다.",
-        "pronun": "라이크와이즈. 잇 윌 비 어 웰컴 리스파이트 프롬 아워 유주얼 프로페셔널 루트인즈."
-      }
-    ]
-  },
-  "en_business_work": {
-    "type": "script",
-    "lines": [
-      {
-        "speaker": "A",
-        "text": "Good morning, everyone. Thank you for attending this quarterly review meeting.",
-        "reading": "",
-        "ko": "안녕하십니까, 여러분. 이번 분기 리뷰 회의에 참석해 주셔서 감사합니다.",
-        "pronun": "구드 모닝, 에브리원. 땡큐 포 어텐딩 디스 쿼털리 리뷰 미팅."
-      },
-      {
-        "speaker": "B",
-        "text": "Good morning, Sarah. We're eager to hear the updates.",
-        "reading": "",
-        "ko": "안녕하세요, 사라. 업데이트를 들을 준비가 되었습니다.",
-        "pronun": "구드 모닝, 사라. 위아 이가 투 히어 더 업데이츠."
-      },
-      {
-        "speaker": "A",
-        "text": "First, let's go over the performance metrics from the last quarter.",
-        "reading": "",
-        "ko": "먼저, 지난 분기의 성과 지표를 살펴보겠습니다.",
-        "pronun": "퍼스트, 렛츠 고 오버 더 퍼포먼스 메트릭스 프롬 더 라스트 쿼털."
-      },
-      {
-        "speaker": "B",
-        "text": "Certainly. I've prepared a brief summary of our team's contributions.",
-        "reading": "",
-        "ko": "물론입니다. 저희 팀의 기여도에 대한 간략한 요약을 준비했습니다.",
-        "pronun": "서튼리. 아이브 프리페어드 어 브리프 서머리 오브 아워 팀스 컨트리뷰션스."
-      },
-      {
-        "speaker": "A",
-        "text": "Excellent. Moving on, I'd like to discuss the upcoming product launch.",
-        "reading": "",
-        "ko": "훌륭합니다. 다음으로, 곧 있을 제품 출시에 대해 논의하고 싶습니다.",
-        "pronun": "엑설런트. 무빙 온, 아이드 라이크 투 디스커스 더 업커밍 프로덕트 런치."
-      },
-      {
-        "speaker": "B",
-        "text": "I have some preliminary feedback on the marketing materials that might be beneficial.",
-        "reading": "",
-        "ko": "마케팅 자료에 대한 몇 가지 예비 피드백이 있는데, 도움이 될 수 있을 것입니다.",
-        "pronun": "아이 해브 섬 프리미너리 피드백 온 더 마케팅 머티리얼스 댓 마이트 비 베니피셜."
-      },
-      {
-        "speaker": "A",
-        "text": "That would be greatly appreciated. Your insights are always valuable.",
-        "reading": "",
-        "ko": "정말 감사할 것입니다. 당신의 통찰력은 항상 귀중합니다.",
-        "pronun": "댓 우드 비 그레이틀리 어프리시에이티드. 요 인사이츠 아 올웨이즈 밸류어블."
-      },
-      {
-        "speaker": "B",
-        "text": "Thank you, Sarah. I will ensure my points are concise for your presentation later.",
-        "reading": "",
-        "ko": "감사합니다, 사라. 나중에 당신의 발표를 위해 제 요점들을 간결하게 만들도록 하겠습니다.",
-        "pronun": "땡큐, 사라. 아이 윌 엔슈어 마이 포인트스 아 컨사이즈 포 요어 프레젠테이션 레이터."
-      }
-    ]
-  },
-  "ja_word_daily": {
-    "type": "word",
-    "items": [
-      {
-        "word": "朝食",
-        "reading": "ちょうしょく",
-        "ko": "아침 식사",
-        "pronun": "쵸-쇼쿠",
-        "example": "朝食はパンを食べました。"
-      },
-      {
-        "word": "洗顔",
-        "reading": "せんがん",
-        "ko": "세안",
-        "pronun": "센간",
-        "example": "朝、洗顔をします。"
-      },
-      {
-        "word": "着替える",
-        "reading": "きがえる",
-        "ko": "갈아입다",
-        "pronun": "키가에루",
-        "example": "学校に着替えます。"
-      },
-      {
-        "word": "カフェ",
-        "reading": "かふぇ",
-        "ko": "카페",
-        "pronun": "카후에",
-        "example": "友達とカフェに行きました。"
-      },
-      {
-        "word": "注文",
-        "reading": "ちゅうもん",
-        "ko": "주문",
-        "pronun": "츄-몬",
-        "example": "コーヒーを注文しました。"
-      },
-      {
-        "word": "天気",
-        "reading": "てんき",
-        "ko": "날씨",
-        "pronun": "텐키",
-        "example": "今日の天気はどうですか？"
-      },
-      {
-        "word": "晴れ",
-        "reading": "はれ",
-        "ko": "맑음",
-        "pronun": "하레",
-        "example": "明日は晴れるでしょう。"
-      },
-      {
-        "word": "傘",
-        "reading": "かさ",
-        "ko": "우산",
-        "pronun": "카사",
-        "example": "雨が降るので傘を持っていきます。"
+        "ko": "다음 단계를 자세히 논의하기 위해 후속 회의를 잡아야 할 것 같아요.",
+        "pronun": "위 슛 스케줄 어 팔로우업 미팅 투 디스커스 더 넥스트 스텝스 인 디테일."
       }
     ]
   },
@@ -931,7 +638,7 @@
         "reading": "ほてる",
         "ko": "호텔",
         "pronun": "호테루",
-        "example": "ホテルを予約しました。"
+        "example": "ホテルにチェックインしました。"
       },
       {
         "word": "空港",
@@ -941,11 +648,18 @@
         "example": "空港までタクシーで行きました。"
       },
       {
-        "word": "駅",
-        "reading": "えき",
-        "ko": "역",
-        "pronun": "에키",
-        "example": "駅で友達と待ち合わせます。"
+        "word": "予約",
+        "reading": "よやく",
+        "ko": "예약",
+        "pronun": "요야쿠",
+        "example": "レストランを予約しました。"
+      },
+      {
+        "word": "道",
+        "reading": "みち",
+        "ko": "길",
+        "pronun": "미치",
+        "example": "この道はどこへ行きますか？"
       },
       {
         "word": "右",
@@ -959,89 +673,21 @@
         "reading": "ひだり",
         "ko": "왼쪽",
         "pronun": "히다리",
-        "example": "左に見える建物です。"
-      },
-      {
-        "word": "まっすぐ",
-        "reading": "まっすぐ",
-        "ko": "똑바로",
-        "pronun": "맛스구",
-        "example": "まっすぐ行ってください。"
+        "example": "左へ進んでください。"
       },
       {
         "word": "注文",
         "reading": "ちゅうもん",
         "ko": "주문",
         "pronun": "츄-몬",
-        "example": "料理を注文します。"
+        "example": "コーヒーを注文しました。"
       },
       {
-        "word": "メニュー",
-        "reading": "めにゅー",
-        "ko": "메뉴",
-        "pronun": "메뉴-",
-        "example": "メニューを見せてください。"
-      }
-    ]
-  },
-  "ja_word_hobby": {
-    "type": "word",
-    "items": [
-      {
-        "word": "サイクリング",
-        "reading": "さいくりんぐ",
-        "ko": "자전거 타기",
-        "pronun": "사이쿠링구",
-        "example": "週末はサイクリングをします。"
-      },
-      {
-        "word": "キャンプ",
-        "reading": "きゃんぷ",
-        "ko": "캠핑",
-        "pronun": "캰푸",
-        "example": "家族でキャンプに行きました。"
-      },
-      {
-        "word": "ハイキング",
-        "reading": "はいきんぐ",
-        "ko": "등산",
-        "pronun": "하이킹구",
-        "example": "山でハイキングを楽しみました。"
-      },
-      {
-        "word": "登山",
-        "reading": "とざん",
-        "ko": "등산",
-        "pronun": "토잔",
-        "example": "初心者でも楽しめる登山コースがあります。"
-      },
-      {
-        "word": "釣り",
-        "reading": "つり",
-        "ko": "낚시",
-        "pronun": "츠리",
-        "example": "川で釣りをしました。"
-      },
-      {
-        "word": "アウトドア",
-        "reading": "あうとどあ",
-        "ko": "야외 활동",
-        "pronun": "아우토도아",
-        "example": "アウトドアは私の趣味です。"
-      },
-      {
-        "word": "散歩",
-        "reading": "さんぽ",
-        "ko": "산책",
-        "pronun": "삼포",
-        "example": "近所を散歩するのが好きです。"
-      },
-      {
-        "word": "ジョギング",
-        "reading": "じょぎんぐ",
-        "ko": "조깅",
-        "pronun": "조깅구",
-        "example": "毎朝ジョギングをしています。"
+        "word": "会計",
+        "reading": "かいけい",
+        "ko": "계산",
+        "pronun": "카이케이",
+        "example": "会計をお願いします。"
       }
     ]
   },
@@ -1052,7 +698,7 @@
         "word": "会議",
         "reading": "かいぎ",
         "ko": "회의",
-        "pronun": "카이'기",
+        "pronun": "카이기",
         "example": "会議を始めましょう。"
       },
       {
@@ -1060,21 +706,28 @@
         "reading": "しりょう",
         "ko": "자료",
         "pronun": "시료",
-        "example": "会議の資料を配布します。"
-      },
-      {
-        "word": "報告",
-        "reading": "ほうこく",
-        "ko": "보고",
-        "pronun": "호오코쿠",
-        "example": "進捗を報告してください。"
+        "example": "会議の資料を配ってください。"
       },
       {
         "word": "発表",
         "reading": "はっぴょう",
         "ko": "발표",
         "pronun": "핫표",
-        "example": "プレゼンテーションを発表します。"
+        "example": "来週、プレゼンテーションの発表があります。"
+      },
+      {
+        "word": "フィードバック",
+        "reading": "ふぃーどばっく",
+        "ko": "피드백",
+        "pronun": "휘도밧쿠",
+        "example": "仕事のフィードバックをもらいました。"
+      },
+      {
+        "word": "議事録",
+        "reading": "ぎじろく",
+        "ko": "의사록",
+        "pronun": "기지로쿠",
+        "example": "議事録を作成してください。"
       },
       {
         "word": "質問",
@@ -1084,25 +737,18 @@
         "example": "何か質問はありますか？"
       },
       {
-        "word": "意見",
-        "reading": "いけん",
-        "ko": "의견",
-        "pronun": "이켄",
-        "example": "皆さんの意見を聞かせてください。"
-      },
-      {
-        "word": "フィードバック",
-        "reading": "フィードバック",
-        "ko": "피드백",
-        "pronun": "피-도바쿠",
-        "example": "フィードバックをお願いします。"
-      },
-      {
         "word": "提案",
         "reading": "ていあん",
         "ko": "제안",
-        "pronun": "테-안",
-        "example": "新しい提案があります。"
+        "pronun": "테이안",
+        "example": "新しい企画を提案します。"
+      },
+      {
+        "word": "報告",
+        "reading": "ほうこく",
+        "ko": "보고",
+        "pronun": "호오코쿠",
+        "example": "進捗状況を報告してください。"
       }
     ]
   },
@@ -1114,56 +760,56 @@
         "text": "おはようございます。",
         "reading": "おはようございます。",
         "ko": "안녕하세요.",
-        "pronun": "오하요-고자이마스"
+        "pronun": "오하요-고자이마스."
       },
       {
         "speaker": "B",
-        "text": "おはようございます。いい天気ですね。",
-        "reading": "おはようございます。いい てんきですね。",
-        "ko": "안녕하세요. 좋은 날씨네요.",
-        "pronun": "오하요-고자이마스. 이이 텐키데스네"
+        "text": "おはようございます。",
+        "reading": "おはようございます。",
+        "ko": "안녕하세요.",
+        "pronun": "오하요-고자이마스."
       },
       {
         "speaker": "A",
-        "text": "そうですね。どこかへ行きますか？",
-        "reading": "そうですね。どこかへ いきますか？",
-        "ko": "그렇네요. 어디라도 가세요?",
-        "pronun": "소-데스네. 도코카에 이키마스카?"
+        "text": "いい天気ですね。",
+        "reading": "いい てんきですね。",
+        "ko": "날씨가 좋네요.",
+        "pronun": "이- 텐키데스네."
       },
       {
         "speaker": "B",
-        "text": "はい、カフェへ行きます。",
-        "reading": "はい、カフェへ いきます。",
-        "ko": "네, 카페에 갈 거예요.",
-        "pronun": "하이, 카훼에 이키마스"
+        "text": "そうですね。散歩に行きたいです。",
+        "reading": "そうですね。さんぽにいきたいです。",
+        "ko": "그러네요. 산책 가고 싶어요.",
+        "pronun": "소-데스네. 삼뽀니 이끼타이데스."
       },
       {
         "speaker": "A",
-        "text": "いいですね。私もコーヒーを飲みたいです。",
-        "reading": "いいですね。わたしも コーヒーを のみたいです。",
-        "ko": "좋네요. 저도 커피를 마시고 싶어요.",
-        "pronun": "이이데스네. 와타시모 코-히-오 노미타이데스"
+        "text": "カフェに行きましょうか。",
+        "reading": "カフェにいきましょうか。",
+        "ko": "카페에 갈까요?",
+        "pronun": "카페니 이키마쇼-까."
       },
       {
         "speaker": "B",
-        "text": "一緒に行きましょうか？",
-        "reading": "いっしょに いきましょうか？",
-        "ko": "같이 갈까요?",
-        "pronun": "잇쇼니 이키마쇼-카?"
+        "text": "いいですね。コーヒーを飲みたいです。",
+        "reading": "いいですね。コーヒーをのみたいです。",
+        "ko": "좋아요. 커피 마시고 싶어요.",
+        "pronun": "이-데스네. 코-히-오 노미타이데스."
       },
       {
         "speaker": "A",
-        "text": "はい、ぜひ！",
-        "reading": "はい、ぜひ！",
-        "ko": "네, 좋아요!",
-        "pronun": "하이, 제히!"
+        "text": "私もです。朝ごはんも食べますか？",
+        "reading": "わたしもです。あさごはんもたべますか？",
+        "ko": "저도요. 아침 식사도 할 건가요?",
+        "pronun": "와타시모데스. 아사고항모 타베마스까."
       },
       {
         "speaker": "B",
-        "text": "では、行きましょう。",
-        "reading": "では、いきましょう。",
-        "ko": "그럼, 갑시다.",
-        "pronun": "데와, 이키마쇼-"
+        "text": "はい、食べたいです。パンがいいです。",
+        "reading": "はい、たべたいです。パンがいいです。",
+        "ko": "네, 먹고 싶어요. 빵이 좋아요.",
+        "pronun": "하이, 타베타이데스. 빵가 이이데스."
       }
     ]
   },
@@ -1175,56 +821,56 @@
         "text": "すみません、ホテルはどこですか。",
         "reading": "すみません、ホテルはどこですか。",
         "ko": "실례합니다, 호텔은 어디입니까?",
-        "pronun": "스미마셍, 호텔와 도코데스까."
+        "pronun": "스미마셍, 호테루와 도코데스까."
       },
       {
         "speaker": "B",
         "text": "まっすぐ行って、右に曲がってください。",
         "reading": "まっすぐ行って、右に曲がってください。",
-        "ko": "똑바로 가서, 오른쪽으로 돌아주세요.",
-        "pronun": "맛스구 잇떼, 미기니 마갓떼 쿠다사이."
+        "ko": "직진해서 오른쪽으로 돌아주세요.",
+        "pronun": "맛스구 잇테, 미기니 마갓테쿠다사이."
       },
       {
         "speaker": "A",
-        "text": "ありがとう。",
-        "reading": "ありがとう。",
+        "text": "ありがとうございます。",
+        "reading": "ありがとうございます。",
         "ko": "감사합니다.",
-        "pronun": "아리가토-."
+        "pronun": "아리가토 고자이마스."
       },
       {
         "speaker": "B",
         "text": "どういたしまして。",
         "reading": "どういたしまして。",
         "ko": "천만에요.",
-        "pronun": "도-이타시마시떼."
+        "pronun": "도-이타시마시테."
       },
       {
         "speaker": "A",
-        "text": "この電車は空港に行きますか。",
-        "reading": "この電車は空港に行きますか。",
-        "ko": "이 전철은 공항에 갑니까?",
-        "pronun": "코노 덴샤와 쿠-코-니 이키마스까."
+        "text": "この飛行機は東京に行きますか。",
+        "reading": "この飛行機は東京に行きますか。",
+        "ko": "이 비행기는 도쿄로 갑니까?",
+        "pronun": "코노 히코-키와 토-쿄-니 이키마스까."
       },
       {
         "speaker": "B",
-        "text": "いいえ、行きません。",
-        "reading": "いいえ、行きません。",
-        "ko": "아니요, 가지 않습니다.",
-        "pronun": "이-에, 이키마셍."
+        "text": "はい、そうです。",
+        "reading": "はい、そうです。",
+        "ko": "네, 맞습니다.",
+        "pronun": "하이, 소-데스."
       },
       {
         "speaker": "A",
-        "text": "すみません、これをください。",
-        "reading": "すみません、これをください。",
-        "ko": "실례합니다, 이것을 주세요.",
-        "pronun": "스미마셍, 코레오 쿠다사이."
+        "text": "これをください。",
+        "reading": "これをください。",
+        "ko": "이것으로 주세요.",
+        "pronun": "코레오 쿠다사이."
       },
       {
         "speaker": "B",
-        "text": "はい、かしこまりました。",
-        "reading": "はい、かしこまりました。",
-        "ko": "네, 알겠습니다.",
-        "pronun": "하이, 카시코마리마시따."
+        "text": "はい、どうぞ。",
+        "reading": "はい、どうぞ。",
+        "ko": "네, 여기요.",
+        "pronun": "하이, 도-조."
       }
     ]
   },
@@ -1233,73 +879,202 @@
     "lines": [
       {
         "speaker": "A",
-        "text": "こんにちは、田中さん。",
-        "reading": "こんにちは、たなかさん。",
-        "ko": "안녕하세요, 다나카 씨.",
-        "pronun": "곤니치와, 타나카상."
+        "text": "こんにちは。",
+        "reading": "こんにちわ。",
+        "ko": "안녕하세요.",
+        "pronun": "곤니치와."
       },
       {
         "speaker": "B",
-        "text": "こんにちは、キムさん。お元気ですか？",
-        "reading": "こんにちは、キムさん。おげんきですか？",
-        "ko": "안녕하세요, 김 씨. 잘 지내세요?",
-        "pronun": "곤니치와, 키무상. 오겡키데스까?"
+        "text": "こんにちは。",
+        "reading": "こんにちわ。",
+        "ko": "안녕하세요.",
+        "pronun": "곤니치와."
       },
       {
         "speaker": "A",
-        "text": "はい、元気です。週末は何をしましたか？",
-        "reading": "はい、げんきです。しゅうまつはなにをしましたか？",
-        "ko": "네, 잘 지내요. 주말에 뭐 하셨어요?",
-        "pronun": "하이, 겡키데스. 슈우마츠와 나니오 시마시타까?"
+        "text": "週末はどうでしたか？",
+        "reading": "しゅうまつはどうでしたか？",
+        "ko": "주말 어떻게 보내셨어요?",
+        "pronun": "슈-마츠와 도-데시타까?"
       },
       {
         "speaker": "B",
-        "text": "土曜日は自転車に乗りました。",
-        "reading": "どようびはじてんしゃにのりました。",
-        "ko": "토요일에는 자전거를 탔어요.",
-        "pronun": "도요오비와 지텐샤니 노리마시타."
+        "text": "自転車に乗りました。",
+        "reading": "じてんしゃにのりました。",
+        "ko": "자전거 탔어요.",
+        "pronun": "지텐샤니 노리마시타."
       },
       {
         "speaker": "A",
-        "text": "へえ、いいですね。どこへ行きましたか？",
-        "reading": "へえ、いいですね。どこへいきましたか？",
-        "ko": "와, 좋네요. 어디에 갔어요?",
-        "pronun": "헤에, 이이데스네. 도코에 이끼마시타까?"
+        "text": "いいですね！",
+        "reading": "いいですね！",
+        "ko": "좋네요!",
+        "pronun": "이-데스네!"
       },
       {
         "speaker": "B",
-        "text": "公園へ行きました。とても楽しかったです。",
-        "reading": "こうえんへいきました。とてもたのしかったです。",
-        "ko": "공원에 갔어요. 아주 즐거웠어요.",
-        "pronun": "코오엔에 이끼마시타. 토테모 타노시캇타데스."
+        "text": "ええ、楽しかったです。",
+        "reading": "ええ、たのしかったです。",
+        "ko": "네, 즐거웠어요.",
+        "pronun": "에-, 타노시캇타데스."
       },
       {
         "speaker": "A",
-        "text": "そうなんですか。私もアウトドアが好きです。",
-        "reading": "そうなんですか。わたしもおアウトドアがすきです。",
-        "ko": "그래요? 저도 아웃도어를 좋아해요.",
-        "pronun": "소오난데스까. 와타시모 아웃도어가 스키데스."
+        "text": "キャンプも好きですか？",
+        "reading": "キャンプもすきですか？",
+        "ko": "캠핑도 좋아하세요?",
+        "pronun": "챰푸모 스키데스까?"
       },
       {
         "speaker": "B",
-        "text": "キャンプもしますか？",
-        "reading": "キャンプもしますか？",
-        "ko": "캠핑도 하세요?",
-        "pronun": "컁푸모 시마스까?"
+        "text": "はい、大好きです。",
+        "reading": "はい、だいすきです。",
+        "ko": "네, 아주 좋아해요.",
+        "pronun": "하이, 다이스키데스."
       },
       {
         "speaker": "A",
-        "text": "はい、時々します。来月、友達とキャンプに行きます。",
-        "reading": "はい、ときどきします。らいげつ、ともだちとキャンプにいきます。",
-        "ko": "네, 가끔 해요. 다음 달에 친구와 캠핑에 갈 거예요.",
-        "pronun": "하이, 토키도키 시마스. 라이게츠, 토모다치토 컁푸니 이끼마스."
+        "text": "アウトドアが趣味なんですね。",
+        "reading": "アウトドアがしゅみなんですね。",
+        "ko": "아웃도어 활동이 취미시군요.",
+        "pronun": "아웃도아 가 슈미 난데스네."
       },
       {
         "speaker": "B",
-        "text": "それはいいですね！楽しんできてください。",
-        "reading": "それはいいですね！たのしんできてください。",
-        "ko": "정말 좋네요! 즐겁게 다녀오세요.",
-        "pronun": "소레와 이이데스네! 타노신데 키테 쿠다사이."
+        "text": "そうです。",
+        "reading": "そうです。",
+        "ko": "맞아요.",
+        "pronun": "소-데스."
+      }
+    ]
+  },
+  "ja_beginner_work": {
+    "type": "script",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "おはようございます。会議は始まりますか？",
+        "reading": "おはようございます。かいぎははじまりますか？",
+        "ko": "안녕하세요. 회의는 시작하나요?",
+        "pronun": "오하요-고자이마스. 카이기와 하지마리마스까?"
+      },
+      {
+        "speaker": "B",
+        "text": "はい、もうすぐ始まります。席に座ってください。",
+        "reading": "はい、もうすぐはじまります。せきにすわってください。",
+        "ko": "네, 곧 시작합니다. 자리에 앉아주세요.",
+        "pronun": "하이, 모-스구 하지마리마스. 세키니 스왓떼 쿠다사이."
+      },
+      {
+        "speaker": "A",
+        "text": "この資料（しりょう）は、何ですか？",
+        "reading": "このしりょうは、なんですか？",
+        "ko": "이 자료는 무엇인가요?",
+        "pronun": "코노 시료-와, 난데스까?"
+      },
+      {
+        "speaker": "B",
+        "text": "今日の会議の議題（ぎだい）です。確認（かくにん）してください。",
+        "reading": "きょうのかいぎのぎだい です。かくにんしてください。",
+        "ko": "오늘 회의의 안건입니다. 확인해주세요.",
+        "pronun": "쿄-노 카이기노 기다이 데스. 카쿠닌 시떼 쿠다사이."
+      },
+      {
+        "speaker": "A",
+        "text": "わかりました。ご意見（いけん）はありますか？",
+        "reading": "わかりました。ごいけんはありますか？",
+        "ko": "알겠습니다. 의견이 있으신가요?",
+        "pronun": "와카리마시따. 고이켄와 아리마스까?"
+      },
+      {
+        "speaker": "B",
+        "text": "はい、私（わたし）は、この点（てん）について、少し（すこし）話したいです。",
+        "reading": "はい、わたしは、このてんについて、すこしはなしたいです。",
+        "ko": "네, 저는 이 점에 대해 조금 이야기하고 싶습니다.",
+        "pronun": "하이, 와타시와, 코노 텐니 츠이떼, 스코시 하나시따이 데스."
+      },
+      {
+        "speaker": "A",
+        "text": "プレゼンテーション、良（よ）かったですよ。",
+        "reading": "プレゼンテーション、よかったですよ。",
+        "ko": "프레젠테이션, 좋았어요.",
+        "pronun": "프레젠테-숀, 요깟따 데스요."
+      },
+      {
+        "speaker": "B",
+        "text": "ありがとうございます。もっと頑張（がんば）ります。",
+        "reading": "ありがとうございます。もっとがんばります。",
+        "ko": "감사합니다. 더 노력하겠습니다.",
+        "pronun": "아리가토-고자이마스. 못또 간바리마스."
+      }
+    ]
+  },
+  "ja_daily_daily": {
+    "type": "script",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "おはようございます。いい天気ですね！",
+        "reading": "おはようございます。いいてんきですね！",
+        "ko": "안녕하세요. 날씨 좋네요!",
+        "pronun": "오하요- 고자이마스. 이이 텐키 데스네!"
+      },
+      {
+        "speaker": "B",
+        "text": "本当ですね。朝から気分がいいです。",
+        "reading": "ほんとうですね。あさからきぶんがいいです。",
+        "ko": "정말요. 아침부터 기분이 좋아요.",
+        "pronun": "혼토- 데스네. 아사카라 키분가 이이데스."
+      },
+      {
+        "speaker": "A",
+        "text": "何か朝食は食べましたか？",
+        "reading": "なにかちょうしょくはたべましたか？",
+        "ko": "아침 식사는 뭐 좀 드셨어요?",
+        "pronun": "나니카 쵸-쇼쿠와 타베마시타카?"
+      },
+      {
+        "speaker": "B",
+        "text": "ええ、パンとコーヒーを飲みました。あなたは？",
+        "reading": "ええ、パンとコーヒーをのみました。あなたは？",
+        "ko": "네, 빵이랑 커피 마셨어요. 당신은요?",
+        "pronun": "에- 빵토 코-히-오 노미마시타. 아나타와?"
+      },
+      {
+        "speaker": "A",
+        "text": "私はトーストにジャムを塗って食べました。",
+        "reading": "わたしはトーストにジャムをぬってたべました。",
+        "ko": "저는 토스트에 잼을 발라 먹었어요.",
+        "pronun": "와타시와 토-스토니 쟈무오 눗테 타베마시타."
+      },
+      {
+        "speaker": "B",
+        "text": "いいですね。この後、カフェに行こうと思っています。",
+        "reading": "いいですね。このあと、カフェにいこうとおもっています。",
+        "ko": "좋네요. 이따가 카페에 갈 생각이에요.",
+        "pronun": "이이데스네. 코노 아토, 카페니 이코-토 오못테 이마스."
+      },
+      {
+        "speaker": "A",
+        "text": "私もです！どこかいい場所を知っていますか？",
+        "reading": "わたしもです！どこかいいばしょをしっていますか？",
+        "ko": "저도요! 괜찮은 곳 알고 있나요?",
+        "pronun": "와타시모 데스! 도코카 이이 바쇼오 싯테 이마스카?"
+      },
+      {
+        "speaker": "B",
+        "text": "駅の近くに新しいカフェができたんですよ。",
+        "reading": "えきのちかくにあたらしいカフェができたんですよ。",
+        "ko": "역 근처에 새로운 카페가 생겼어요.",
+        "pronun": "에키노 치카쿠니 아타라시이 카페가 데키탄데스요."
+      },
+      {
+        "speaker": "A",
+        "text": "本当ですか？じゃあ、そこに行きましょう！",
+        "reading": "ほんとうですか？じゃあ、そこにいましょう！",
+        "ko": "정말요? 그럼, 거기로 가요!",
+        "pronun": "혼토- 데스카? 쟈-, 소코니 이마쇼-!"
       }
     ]
   },
@@ -1308,134 +1083,303 @@
     "lines": [
       {
         "speaker": "A",
-        "text": "すみません、このホテルはどこですか？",
-        "reading": "すみません、このホテルはどこですか？",
-        "ko": "실례합니다, 이 호텔은 어디인가요?",
-        "pronun": "스미마셍, 코노 호텔와 도코데스까?"
+        "text": "すみません、このホテルの予約はまだ空いていますか？",
+        "reading": "すみません、このホテルのよやくはまだあいていますか？",
+        "ko": "실례합니다, 이 호텔 예약은 아직 가능한가요?",
+        "pronun": "스미마셍, 코노 호텔노 요야쿠와 마다 아이테이마스카?"
       },
       {
         "speaker": "B",
-        "text": "ああ、あちらの大きな建物ですよ。まっすぐ行って、右に曲がってください。",
-        "reading": "ああ、あちらのおおきな たてものは、まっすぐ いって、みぎに まがってください。",
-        "ko": "아, 저기 큰 건물이에요. 똑바로 가서 오른쪽으로 도세요.",
-        "pronun": "아아, 아치라노 오오키나 타테모노데스요. 맛스구 잇테, 미기니 마갓테쿠다사이."
+        "text": "はい、お部屋はまだいくつかご用意できますよ。",
+        "reading": "はい、おへやはまだいくつかごよういできますよ。",
+        "ko": "네, 방은 아직 몇 개 준비 가능합니다.",
+        "pronun": "하이, 오헤야와 마다 이쿠츠카 고요이 데키마스요."
       },
       {
         "speaker": "A",
-        "text": "ありがとうございます。空港はこの近くにありますか？",
-        "reading": "ありがとうございます。くうこうは この ちかくに ありますか？",
-        "ko": "감사합니다. 공항은 이 근처에 있나요?",
-        "pronun": "아리가토 고자이마스. 쿠코와 코노 치카쿠니 아리마스까?"
+        "text": "よかったです。空港からホテルまではどうやって行くのが一番早いですか？",
+        "reading": "よかったです。くうこうからホテルまではどうやっていくのがいちばんはやいですか？",
+        "ko": "다행이네요. 공항에서 호텔까지 어떻게 가는 것이 가장 빠른가요?",
+        "pronun": "요캇타데스. 쿠코-카라 호텔마데와 도-얏테 이쿠노가 이치방 하야이데스카?"
       },
       {
         "speaker": "B",
-        "text": "いいえ、空港は少し離れていますね。バスかタクシーが便利ですよ。",
-        "reading": "いいえ、くうこうは すこし はなれていますね。バスかタクシーが べんりですよ。",
-        "ko": "아니요, 공항은 조금 떨어져 있어요. 버스나 택시가 편리해요.",
-        "pronun": "이-에, 쿠코와 스코시 하나레테 이마스네. 바스까 타쿠시-가 벤리데스요."
+        "text": "空港からはリムジンバスが便利ですよ。ホテルまで直行します。",
+        "reading": "くうこうからはリムジンバスがべんりですよ。ホテルまでちょっこうします。",
+        "ko": "공항에서는 리무진 버스가 편리해요. 호텔까지 직행합니다.",
+        "pronun": "쿠코-카라와 리무진 바스 가 벤리데스요. 호텔마데 초코- 시마스."
       },
       {
         "speaker": "A",
-        "text": "そうですか。ここで何か美味しいものは食べられますか？",
-        "reading": "そうですか。ここで なにか おいしいものは たべられますか？",
-        "ko": "그래요. 여기서 맛있는 것을 먹을 수 있나요?",
-        "pronun": "소-데스까. 코코데 나니카 오이시-모노와 타베라레마스까?"
+        "text": "わかりました。バス停はどこにありますか？",
+        "reading": "わかりました。バスていはどこにありますか？",
+        "ko": "알겠습니다. 버스 정류장은 어디에 있나요?",
+        "pronun": "와카리마시타. 바스테-와 도코니 아리마스카?"
       },
       {
         "speaker": "B",
-        "text": "はい、この通りにいくつかレストランがありますよ。和食も洋食もあります。",
-        "reading": "はい、この とおりに いくつか レストランが ありますよ。わしょくも ようしょくも あります。",
-        "ko": "네, 이 거리에 레스토랑이 몇 군데 있어요. 일식도 양식도 있어요.",
-        "pronun": "하이, 코노 토오리니 이쿠츠카 레스토랑가 아리마스요. 와쇼쿠모 요쇼쿠모 아리마스."
+        "text": "到着ロビーを出て、右手に進んでください。看板が出ています。",
+        "reading": "とうちゃくロビーをでて、みぎてにすすんでください。かんばんがでています。",
+        "ko": "도착 로비를 나가서 오른쪽으로 가주세요. 간판이 나와 있습니다.",
+        "pronun": "토차쿠 로비-오 데테, 미기테니 스슨데 쿠다사이. 칸반가 데테이마스."
       },
       {
         "speaker": "A",
-        "text": "それはいいですね。じゃあ、おすすめは何ですか？",
-        "reading": "それは いいですね。じゃあ、おすすめは なんですか？",
-        "ko": "정말 좋네요. 그럼, 추천 메뉴는 무엇인가요?",
-        "pronun": "소레와 이-데스네. 쟈-, 오스스메와 난데스까?"
+        "text": "ありがとうございます。晩ごはんにおすすめのお店はありますか？",
+        "reading": "ありがとうございます。ばんごはんにおすすめのみせはありますか？",
+        "ko": "감사합니다. 저녁 식사로 추천할 만한 가게가 있나요?",
+        "pronun": "아리가토- 고자이마스. 반고한니 오스스메노 미세와 아리마스카?"
       },
       {
         "speaker": "B",
-        "text": "うーん、やっぱりこの店のラーメンは美味しいですよ。",
-        "reading": "うーん、やっぱり この みせの ラーメンは おいしいですよ。",
-        "ko": "음, 역시 이 가게의 라멘이 맛있어요.",
-        "pronun": "우-음, 얏빠리 코노 미세노 라-멘와 오이시-데스요."
+        "text": "近くに美味しい和食屋さんがいくつかありますよ。歩いて5分くらいです。",
+        "reading": "ちかくにおいしいわしょく屋さんがいくつかありますよ。あるいて5ふんくらいです。",
+        "ko": "가까운 곳에 맛있는 일식집이 몇 군데 있어요. 걸어서 5분 정도입니다.",
+        "pronun": "치카쿠니 오이시- 와쇼쿠 산가 이쿠츠카 아리마스요. 아루이테 고훈 쿠라이데스."
       }
     ]
   },
-  "ja_business_hobby": {
+  "ja_daily_hobby": {
     "type": "script",
     "lines": [
       {
         "speaker": "A",
-        "text": "田中さん、週末はどのように過ごされましたか？",
-        "reading": "たなかさん、しゅうまつはどのようにすごされましたか？",
-        "ko": "다나카 씨, 주말은 어떻게 보내셨어요?",
-        "pronun": "다나까상, 슈-마츠와 도노요-니 스고사레마시타까?"
+        "text": "最近、何か新しい趣味とか始めましたか？",
+        "reading": "さいきん、なにか あたらしい しゅみ とか はじめましたか？",
+        "ko": "최근에 뭔가 새로운 취미라도 시작했어요?",
+        "pronun": "사이킨, 나니카 아타라시이 슈미토카 하지메마시타카?"
       },
       {
         "speaker": "B",
-        "text": "はい、週末は久々にサイクリングを楽しんでまいりました。",
-        "reading": "はい、しゅうまつはひさびさにさいくprintlnぐをたのしんでまいりました。",
-        "ko": "네, 주말에는 오랜만에 자전거 타기를 즐기고 왔습니다.",
-        "pronun": "하이, 슈-마츠와 히사비사니 사이꾸링구오 타노신데 마이리마시따."
+        "text": "ええ、実は去年の夏からサイクリングを始めました。",
+        "reading": "ええ、じつは きょねんの なつから さいrespectivelyリングを はじめました。",
+        "ko": "네, 사실 작년 여름부터 사이클링을 시작했어요.",
+        "pronun": "에에, 지츠와 쿄넨노 나츠카라 사이클링오 하지메마시타."
       },
       {
         "speaker": "A",
-        "text": "それは素晴らしいですね。どちらの方へ行かれたのですか？",
-        "reading": "それはすばらしいですね。どちらのほうへいかれたのですか？",
-        "ko": "정말 멋지네요. 어느 쪽으로 가셨나요?",
-        "pronun": "소레와 스바라시-데스네. 도치라노 호-에 이까레따노데스까?"
+        "text": "へえ、サイクリングいいですね！どこか遠くまで行ったりするんですか？",
+        "reading": "へえ、さいrespectivelyリング いいですね！どこか とおくまで いったりするんですか？",
+        "ko": "와, 사이클링 좋네요! 혹시 멀리까지 가기도 해요?",
+        "pronun": "헤에, 사이클링 이이데스네! 도코카 토오쿠마데 잇타리 스룬데스카?"
       },
       {
         "speaker": "B",
-        "text": "近郊の山間部を走りました。緑が豊かで、とてもリフレッシュできました。",
-        "reading": "きんこうのさんかんぶをはしりました。みどりがゆたかで、とてもりふれっしゅできました。",
-        "ko": "근교의 산간 지역을 달렸습니다. 녹지가 풍부해서 아주 상쾌했습니다.",
-        "pronun": "킨코-노 상깐부오 하시리마시따. 미도리가 유타까데, 토테모 리후렛슈 데키마시따."
+        "text": "はい。週末になると、よく公園の周りを走ったり、少し遠出して海まで行ったりしています。",
+        "reading": "はい。しゅうまつに なると、よく こうえんの まわりを はしったり、すこし とおだしして うみまで いったりしています。",
+        "ko": "네. 주말이 되면 자주 공원 주변을 달리거나, 좀 멀리 나가서 바다까지 가기도 해요.",
+        "pronun": "하이. 슈마츠니 나루토, 요쿠 코엔노 마와리오 핫타리, 스코시 토오다시테 우미마데 잇타리 시테 이마스."
       },
       {
         "speaker": "A",
-        "text": "いいですね。私も最近、キャンプに興味があるんです。",
-        "reading": "いいですね。わたしもさいきん、きゃんぷにきょうみがあるんです。",
-        "ko": "좋네요. 저도 최근에 캠핑에 관심이 생겼어요.",
-        "pronun": "이-데스네. 와따시모 사이킹, 꺈뿌니 쿄-미가 아룬데스."
+        "text": "いいですね。自然を感じながら運動できるのは最高ですよね。",
+        "reading": "いいですね。しぜんを かんじながら うんどうできるのは さいこうですよね。",
+        "ko": "좋네요. 자연을 느끼면서 운동할 수 있는 건 최고죠.",
+        "pronun": "이이데스네. 시젠오 칸지나가라 운도오 데키루노와 사이코-데스요네."
       },
       {
         "speaker": "B",
-        "text": "キャンプですか！いいですね。私もアウトドアは好きで、よく行きますよ。",
-        "reading": "きゃんぷですか！いいですね。わたしもあうとどあはすきで、よくいきますよ。",
-        "ko": "캠핑이라니요! 좋네요. 저도 아웃도어 활동을 좋아해서 자주 갑니다.",
-        "pronun": "꺈뿌데스까! 이-데스네. 와따시모 아웃도아와 스키데, 요꾸 이끼마스요."
+        "text": "ええ、本当にリフレッシュできます。最近はキャンプにも興味が出てきて、道具を揃えようかと考えているんです。",
+        "reading": "ええ、ほんとうに リフレッシュできます。さいきん やま、キャンプにも きょうみが でてきて、どうぐを そろえようかと かんがえているんです。",
+        "ko": "네, 정말 리프레시가 돼요. 요즘은 캠핑에도 관심이 생겨서, 장비를 갖출까 생각하고 있어요.",
+        "pronun": "에에, 혼토-니 리후렛슈 데키마스. 사이킨와 캰푸니모 쿄-미가 데테키테, 도-구오 소로에요-카토 칸가에테이룬데스."
       },
       {
         "speaker": "A",
-        "text": "どのようなアクティビティがお好きですか？",
-        "reading": "どのようなあくてぃびてぃがおすきですか？",
-        "ko": "어떤 종류의 액티비티를 좋아하시나요?",
-        "pronun": "도노요-나 아꾸찌비찌-가 오스키데스까?"
+        "text": "キャンプですか！いいですね！私もアウトドアは好きなので、もしよかったら一緒に行きませんか？",
+        "reading": "キャンプですか！いいですね！わたしも アウトドアは すきなので、もしよかったら いっしょに いきませんか？",
+        "ko": "캠핑이요! 좋네요! 저도 아웃도어는 좋아해서, 괜찮으면 같이 가지 않을래요?",
+        "pronun": "캰푸데스카! 이이데스네! 와타시모 아웃도아와 스키나노데, 모시 요캇타라 잇쇼니 이키마셍카?"
       },
       {
         "speaker": "B",
-        "text": "やはり、自然の中でのんびり過ごすのが一番ですね。焚き火をしたり、星空を眺めたり。",
-        "reading": "やはり、しぜんのなかでのんびりすごすのがいちばんですね。たきびをしたり、ほしぞらをながめたり。",
-        "ko": "역시 자연 속에서 여유롭게 보내는 것이 최고입니다. 모닥불을 피우거나 별을 바라보는 것 말이죠.",
-        "pronun": "야하리, 시젠노 나까데 논비리 스고스노가 이치방데스네. 타끼비오 시따리, 호시조라오 나가메따리."
+        "text": "本当ですか？それは嬉しいです！ぜひお願いします！",
+        "reading": "ほんとうですか？それは うれしいです！ぜひ おねがいします！",
+        "ko": "정말요? 그러면은 기쁘죠! 꼭 부탁해요!",
+        "pronun": "혼토-데스카? 소레와 우레시이데스! 제히 오네가이시마스!"
+      }
+    ]
+  },
+  "ja_daily_work": {
+    "type": "script",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "お疲れ様でした。今日の会議、どうでしたか？",
+        "reading": "おつかれさまでした。きょうのかいぎ、どうでしたか？",
+        "ko": "수고 많으셨습니다. 오늘 회의는 어떠셨어요?",
+        "pronun": "오츠카레사마데시타. 쿄-노 카이기, 도-데시타카?"
+      },
+      {
+        "speaker": "B",
+        "text": "はい、長かったですが、有益でしたよ。",
+        "reading": "はい、ながかったですが、ゆうえきでしたよ。",
+        "ko": "네, 길었지만 유익했어요.",
+        "pronun": "하이, 나가캇타데스가, 유-에키데시타요."
       },
       {
         "speaker": "A",
-        "text": "想像するだけで癒されます。今度、おすすめのキャンプ場を教えていただけますか？",
-        "reading": "そうぞうするだけでいやされます。こんど、おすすめのきゃんぷじょうをおしえていただけますか？",
-        "ko": "상상만 해도 힐링이 됩니다. 다음에 추천할 만한 캠핑장을 알려주실 수 있을까요?",
-        "pronun": "소-조- 스루다께데 이야사레마스. 콘도, 오스스메노 꺈뿌죠-오 오시에떼 이따다께마스까?"
+        "text": "特に、佐藤さんのプレゼン、素晴らしかったです。",
+        "reading": "とくに、さとうさんのプレゼン、すばらしかったです。",
+        "ko": "특히, 사토 씨의 프레젠테이션, 훌륭했어요.",
+        "pronun": "토쿠니, 사토-상노 푸레젠, 스바라시캇타데스."
       },
       {
         "speaker": "B",
-        "text": "ええ、もちろんです。いくつか良い場所がありますよ。",
-        "reading": "ええ、もちろんです。いくつかよいばしょがありますよ。",
-        "ko": "네, 물론입니다. 몇 군데 좋은 장소가 있습니다.",
-        "pronun": "에-, 모찌로-데스. 이꾸쯔까 요-이 바쇼가 아리마스요."
+        "text": "ありがとうございます。でも、もう少し改善点があると思いました。",
+        "reading": "ありがとうございます。でも、もうすこしかいぜんてんがあるとおもいました。",
+        "ko": "감사합니다. 하지만, 좀 더 개선할 점이 있다고 생각했습니다.",
+        "pronun": "아리가토-고자이마스. 데모, 모-스코시 카이젠텐가 아루토 오모이마시타."
+      },
+      {
+        "speaker": "A",
+        "text": "具体的（ぐたいてき）に、どのような点（てん）ですか？",
+        "reading": "ぐたいてきに、どのようなてんですか？",
+        "ko": "구체적으로, 어떤 점인가요?",
+        "pronun": "구타이테키니, 도노요-나 텐데스가?"
+      },
+      {
+        "speaker": "B",
+        "text": "データ（でーた）の提示（ていじ）方法（ほうほう）が、少し（すこし）分かり（わかり）にくかったかもしれません。",
+        "reading": "でーたのていじほうほうが、すこしわかりにくかったかもしれません。",
+        "ko": "데이터 제시 방법이, 조금 이해하기 어려웠을지도 모릅니다.",
+        "pronun": "데-타노 테이지 호-호-가, 스코시 와카리니쿠캇타카모시레마센."
+      },
+      {
+        "speaker": "A",
+        "text": "なるほど、アドバイス（あどばいす）ありがとうございます。",
+        "reading": "なるほど、あどばいすありがとうございます。",
+        "ko": "그렇군요, 조언 감사합니다.",
+        "pronun": "나루호도, 아도바이수 아리가토-고자이마스."
+      },
+      {
+        "speaker": "B",
+        "text": "いえいえ、今度（こんど）はもっと良い（よい）プレゼン（ぷれぜん）になると期待（きたい）しています。",
+        "reading": "いえいえ、こんどはもっとよ い ぷれぜんになるときたいしています。",
+        "ko": "아닙니다, 다음에는 더 좋은 프레젠테이션이 될 것이라고 기대하고 있습니다.",
+        "pronun": "이에이에, 콘도와 못토 요이 푸레젠니 나루토 키타이 시테이마스."
+      }
+    ]
+  },
+  "zh_word_daily": {
+    "type": "word",
+    "items": [
+      {
+        "word": "起床",
+        "reading": "qǐchuáng",
+        "ko": "일어나다",
+        "pronun": "치추앙",
+        "example": "我每天早上六点起床。"
+      },
+      {
+        "word": "洗脸",
+        "reading": "xǐliǎn",
+        "ko": "세수하다",
+        "pronun": "시리엔",
+        "example": "起床后，我先洗脸。"
+      },
+      {
+        "word": "刷牙",
+        "reading": "shuāyá",
+        "ko": "양치하다",
+        "pronun": "슈아야",
+        "example": "洗脸后，我刷牙。"
+      },
+      {
+        "word": "吃早饭",
+        "reading": "chīzǎofàn",
+        "ko": "아침 식사",
+        "pronun": "츠 짜오판",
+        "example": "我喜欢在咖啡馆吃早饭。"
+      },
+      {
+        "word": "咖啡馆",
+        "reading": "kāfēiguǎn",
+        "ko": "카페",
+        "pronun": "카페이꽌",
+        "example": "我们去咖啡馆喝咖啡吧。"
+      },
+      {
+        "word": "天气",
+        "reading": "tiānqì",
+        "ko": "날씨",
+        "pronun": "티엔치",
+        "example": "今天天气很好。"
+      },
+      {
+        "word": "晴天",
+        "reading": "qíngtiān",
+        "ko": "맑은 날",
+        "pronun": "칭티엔",
+        "example": "明天是晴天。"
+      },
+      {
+        "word": "下雨",
+        "reading": "xiàyǔ",
+        "ko": "비 오다",
+        "pronun": "시아위",
+        "example": "外面在下雨。"
+      }
+    ]
+  },
+  "zh_word_travel": {
+    "type": "word",
+    "items": [
+      {
+        "word": "酒店",
+        "reading": "jiǔdiàn",
+        "ko": "호텔",
+        "pronun": "지우디엔",
+        "example": "我需要预订一个酒店。"
+      },
+      {
+        "word": "机场",
+        "reading": "jīchǎng",
+        "ko": "공항",
+        "pronun": "지창",
+        "example": "飞机在机场起飞。"
+      },
+      {
+        "word": "出租车",
+        "reading": "chūzūchē",
+        "ko": "택시",
+        "pronun": "추주처",
+        "example": "请帮我叫一辆出租车。"
+      },
+      {
+        "word": "方向",
+        "reading": "fāngxiàng",
+        "ko": "방향",
+        "pronun": "팡시앙",
+        "example": "请问去火车站怎么走？"
+      },
+      {
+        "word": "左转",
+        "reading": "zuǒzhuǎn",
+        "ko": "좌회전",
+        "pronun": "쭈오쫜",
+        "example": "在下一个路口左转。"
+      },
+      {
+        "word": "右转",
+        "reading": "yòuzhuǎn",
+        "ko": "우회전",
+        "pronun": "요우쫜",
+        "example": "然后右转一直走。"
+      },
+      {
+        "word": "点菜",
+        "reading": "diǎncài",
+        "ko": "주문하다",
+        "pronun": "디엔차이",
+        "example": "服务员，请给我菜单。"
+      },
+      {
+        "word": "买单",
+        "reading": "mǎidān",
+        "ko": "계산하다",
+        "pronun": "마이단",
+        "example": "吃完了，买单。"
       }
     ]
   },
@@ -1454,171 +1398,49 @@
         "reading": "lùyíng",
         "ko": "캠핑",
         "pronun": "루잉",
-        "example": "周末我们去露营吧。"
+        "example": "我们周末去露营。"
       },
       {
-        "word": "徒步",
-        "reading": "túbù",
+        "word": "徒步旅行",
+        "reading": "túbù lǚxíng",
         "ko": "하이킹",
-        "pronun": "투뿌",
-        "example": "他们正在山上徒步。"
+        "pronun": "투부 뤼싱",
+        "example": "徒步旅行很健康。"
       },
       {
         "word": "登山",
         "reading": "dēngshān",
         "ko": "등산",
         "pronun": "덩샨",
-        "example": "他热爱登山和探险。"
+        "example": "她喜欢登山。"
       },
       {
         "word": "野餐",
         "reading": "yěcān",
-        "ko": "피크닉",
-        "pronun": "예찬",
-        "example": "天气好就去野餐。"
+        "ko": "소풍",
+        "pronun": "예짠",
+        "example": "我们去公园野餐。"
       },
       {
         "word": "钓鱼",
         "reading": "diàoyú",
         "ko": "낚시",
         "pronun": "댜오위",
-        "example": "我学会了钓鱼。"
+        "example": "他爱好钓鱼。"
       },
       {
-        "word": "游泳",
-        "reading": "yóuyǒng",
-        "ko": "수영",
-        "pronun": "요우용",
-        "example": "夏天我喜欢游泳。"
+        "word": "划船",
+        "reading": "huáchuán",
+        "ko": "보트 타기",
+        "pronun": "화촨",
+        "example": "夏天我们在湖上划船。"
       },
       {
-        "word": "户外",
-        "reading": "hùwài",
-        "ko": "야외",
-        "pronun": "후와이",
-        "example": "他们喜欢参加户外活动。"
-      }
-    ]
-  },
-  "zh_word_work": {
-    "type": "word",
-    "items": [
-      {
-        "word": "会议",
-        "reading": "huìyì",
-        "ko": "회의",
-        "pronun": "후이이",
-        "example": "我们今天有个重要的会议。"
-      },
-      {
-        "word": "反馈",
-        "reading": "fǎnkuì",
-        "ko": "피드백",
-        "pronun": "판쿠이",
-        "example": "请给我一些关于项目的反馈。"
-      },
-      {
-        "word": "报告",
-        "reading": "bàogào",
-        "ko": "보고서",
-        "pronun": "바오가오",
-        "example": "这份报告需要尽快完成。"
-      },
-      {
-        "word": "讨论",
-        "reading": "tǎolùn",
-        "ko": "토론",
-        "pronun": "타오룬",
-        "example": "大家一起来讨论一下。"
-      },
-      {
-        "word": "演示",
-        "reading": "yǎnshì",
-        "ko": "시연",
-        "pronun": "옌스",
-        "example": "明天我将做一个产品演示。"
-      },
-      {
-        "word": "安排",
-        "reading": "ānpái",
-        "ko": "준비",
-        "pronun": "안파이",
-        "example": "请将会议安排在下午。"
-      },
-      {
-        "word": "总结",
-        "reading": "zǒngjié",
-        "ko": "요약",
-        "pronun": "종지에",
-        "example": "会议结束前，我们来总结一下。"
-      },
-      {
-        "word": "计划",
-        "reading": "jìhuà",
-        "ko": "계획",
-        "pronun": "지화",
-        "example": "我们需要制定下一步的计划。"
-      }
-    ]
-  },
-  "zh_beginner_daily": {
-    "type": "script",
-    "lines": [
-      {
-        "speaker": "A",
-        "text": "早上好！",
-        "reading": "zǎo shàng hǎo!",
-        "ko": "좋은 아침이에요!",
-        "pronun": "자오 샹 하오!"
-      },
-      {
-        "speaker": "B",
-        "text": "早上好！今天天气真好。",
-        "reading": "zǎo shàng hǎo! jīn tiān tiān qì zhēn hǎo.",
-        "ko": "좋은 아침이에요! 오늘 날씨 정말 좋네요.",
-        "pronun": "자오 샹 하오! 진 티엔 티엔 치 쩐 하오."
-      },
-      {
-        "speaker": "A",
-        "text": "是啊，阳光很好。",
-        "reading": "shì a, yáng guāng hěn hǎo.",
-        "ko": "맞아요, 햇살이 좋아요.",
-        "pronun": "쉬 아, 양 꽌 헌 하오."
-      },
-      {
-        "speaker": "B",
-        "text": "你想去咖啡馆吗？",
-        "reading": "nǐ xiǎng qù kā fēi guǎn ma?",
-        "ko": "카페에 가고 싶어요?",
-        "pronun": "니 시앙 취 카 페이 꽌 마?"
-      },
-      {
-        "speaker": "A",
-        "text": "好啊！我们喝咖啡。",
-        "reading": "hǎo a! wǒ men hē kā fēi.",
-        "ko": "좋아요! 우리 커피 마셔요.",
-        "pronun": "하오 아! 워 먼 허 카 페이."
-      },
-      {
-        "speaker": "B",
-        "text": "我喜欢喝拿铁。",
-        "reading": "wǒ xǐ huān hē ná tiě.",
-        "ko": "저는 라떼를 좋아해요.",
-        "pronun": "워 쉬 후안 허 나 티에."
-      },
-      {
-        "speaker": "A",
-        "text": "我也一样。",
-        "reading": "wǒ yě yī yàng.",
-        "ko": "저도 똑같아요.",
-        "pronun": "워 예 이 양."
-      },
-      {
-        "speaker": "B",
-        "text": "走吧！",
-        "reading": "zǒu ba!",
-        "ko": "가요!",
-        "pronun": "쪼우 바!"
+        "word": "户外活动",
+        "reading": "hùwài huódòng",
+        "ko": "야외 활동",
+        "pronun": "후와이 훠동",
+        "example": "我喜欢各种户外活动。"
       }
     ]
   },
@@ -1627,434 +1449,624 @@
     "lines": [
       {
         "speaker": "A",
-        "text": "你好！请问，我能入住吗？",
-        "reading": "Nǐ hǎo! Qǐngwèn, wǒ néng rùzhù ma?",
-        "ko": "안녕하세요! 체크인해도 될까요?",
-        "pronun": "니하오! 칭원, 워 넝 루쭈 마?"
+        "text": "你好，我想订一个房间。",
+        "reading": "Nǐ hǎo, wǒ xiǎng dìng yī ge fángjiān.",
+        "ko": "안녕하세요, 방 하나 예약하고 싶어요.",
+        "pronun": "니 하오, 워 시앙 딩 이 거 팡지엔."
       },
       {
         "speaker": "B",
-        "text": "你好！可以，请出示您的护照。",
-        "reading": "Nǐ hǎo! Kěyǐ, qǐng chūshì nín de hùzhào.",
-        "ko": "안녕하세요! 네, 여권 좀 보여주세요.",
-        "pronun": "니하오! 커이, 칭 추스 닌 더 후자오."
+        "text": "好的，请问您住几天？",
+        "reading": "Hǎo de, qǐng wèn nín zhù jǐ tiān?",
+        "ko": "네, 며칠 묵으시겠어요?",
+        "pronun": "하오 더, 칭 원 닌 주 지 티엔?"
       },
       {
         "speaker": "A",
-        "text": "好的。我的房间在哪里？",
-        "reading": "Hǎo de. Wǒ de fángjiān zài nǎlǐ?",
-        "ko": "알겠습니다. 제 방은 어디에 있나요?",
-        "pronun": "하오 더. 워 더 팡지엔 짜이 날리?"
+        "text": "我想住两天。",
+        "reading": "Wǒ xiǎng zhù liǎng tiān.",
+        "ko": "이틀 묵고 싶어요.",
+        "pronun": "워 시앙 주 리앙 티엔."
       },
       {
         "speaker": "B",
-        "text": "在三楼，302号。",
-        "reading": "Zài sān lóu, sān líng èr hào.",
-        "ko": "3층, 302호입니다.",
-        "pronun": "짜이 싼 러우, 싼 링 얼 하오."
+        "text": "请问您的名字是什么？",
+        "reading": "Qǐng wèn nín de míngzi shì shénme?",
+        "ko": "성함이 어떻게 되세요?",
+        "pronun": "칭 원 닌 더 밍즈 스 션머?"
       },
       {
         "speaker": "A",
-        "text": "谢谢！请问，去机场怎么走？",
-        "reading": "Xièxie! Qǐngwèn, qù jīchǎng zěnme zǒu?",
-        "ko": "감사합니다! 실례지만, 공항까지 어떻게 가나요?",
-        "pronun": "셰셰! 칭원, 취 지창 전머 저우?"
+        "text": "我叫李华。",
+        "reading": "Wǒ jiào Lǐ Huá.",
+        "ko": "제 이름은 리화입니다.",
+        "pronun": "워 지아오 리 화."
       },
       {
         "speaker": "B",
-        "text": "您坐地铁，2号线。",
-        "reading": "Nín zuò dìtiě, èr hào xiàn.",
-        "ko": "지하철 2호선을 타세요.",
-        "pronun": "닌 쭤 띠티에, 얼 하오 시엔."
+        "text": "好的，李华先生，您的房间在三楼。",
+        "reading": "Hǎo de, Lǐ Huá xiānsheng, nín de fángjiān zài sān lóu.",
+        "ko": "네, 리화 씨, 방은 3층에 있습니다.",
+        "pronun": "하오 더, 리 화 시엔셩, 닌 더 팡지엔 자이 싼 러우."
       },
       {
         "speaker": "A",
-        "text": "好的。我饿了，想吃面。",
-        "reading": "Hǎo de. Wǒ è le, xiǎng chī miàn.",
-        "ko": "알겠습니다. 배고파서 면을 먹고 싶어요.",
-        "pronun": "하오 더. 워 어 러, 시앙 츠 미엔."
+        "text": "请问，去机场怎么走？",
+        "reading": "Qǐng wèn, qù jīchǎng zěnme zǒu?",
+        "ko": "실례합니다, 공항에 어떻게 가요?",
+        "pronun": "칭 원, 취 지창 전머 저우?"
       },
       {
         "speaker": "B",
-        "text": "这家餐厅有牛肉面。",
-        "reading": "Zhè jiā cāntīng yǒu niúròu miàn.",
-        "ko": "이 식당에 소고기 국수가 있어요.",
-        "pronun": "저 지아 찬팅 요우 뉴로우 미엔."
+        "text": "往前走，然后左转。",
+        "reading": "Wǎng qián zǒu, ránhòu zuǒ zhuǎn.",
+        "ko": "앞으로 가서, 왼쪽으로 도세요.",
+        "pronun": "왕 치엔 저우, 란허우 쭤 촨."
       },
       {
         "speaker": "A",
-        "text": "太好了！我要一碗。",
-        "reading": "Tài hǎo le! Wǒ yào yī wǎn.",
-        "ko": "정말 좋네요! 한 그릇 주세요.",
-        "pronun": "타이 하오 러! 워 야오 이 완."
+        "text": "我想要一个菜单。",
+        "reading": "Wǒ xiǎng yào yī ge càidān.",
+        "ko": "메뉴판 하나 주세요.",
+        "pronun": "워 시앙 야오 이 거 차이단."
+      },
+      {
+        "speaker": "B",
+        "text": "好的，这是菜单。",
+        "reading": "Hǎo de, zhè shì càidān.",
+        "ko": "네, 여기 메뉴판입니다.",
+        "pronun": "하오 더, 저 스 차이단."
       }
     ]
   },
-  "zh_daily_travel": {
+  "zh_beginner_hobby": {
     "type": "script",
     "lines": [
       {
         "speaker": "A",
-        "text": "你好，请问你们这里有空房间吗？",
-        "reading": "nǐ hǎo, qǐngwèn nǐmen zhèlǐ yǒu kòngfángjiān ma?",
-        "ko": "안녕하세요, 혹시 방 남은 거 있나요?",
-        "pronun": "니하오, 칭원 니먼 쪄리 요 콩팡지엔 마?"
+        "text": "你好！你喜欢做什么？",
+        "reading": "nǐ hǎo! nǐ xǐhuan zuò shénme?",
+        "ko": "안녕하세요! 무엇을 좋아하세요?",
+        "pronun": "니 하오! 니 시환 쭈오 션머?"
       },
       {
         "speaker": "B",
-        "text": "有的，请问您几位？住几天？",
-        "reading": "yǒu de, qǐngwèn nín jǐ wèi? zhù jǐ tiān?",
-        "ko": "네, 있습니다. 몇 분이시고, 며칠 묵으실 건가요?",
-        "pronun": "요 더, 칭원 닌 지 웨이? 쭈 지 티엔?"
+        "text": "你好！我喜欢骑自行车。",
+        "reading": "nǐ hǎo! wǒ xǐhuan qí zìxíngchē.",
+        "ko": "안녕하세요! 저는 자전거 타는 것을 좋아해요.",
+        "pronun": "니 하오! 워 시환 치 쯔싱처."
       },
       {
         "speaker": "A",
-        "text": "一个人，住两晚。",
-        "reading": "yí ge rén, zhù liǎng wǎn.",
-        "ko": "한 명이고, 두 밤 묵을 거예요.",
-        "pronun": "이 거 런, 쭈 리앙 완."
+        "text": "骑自行车很好。",
+        "reading": "qí zìxíngchē hěn hǎo.",
+        "ko": "자전거 타는 것은 아주 좋아요.",
+        "pronun": "치 쯔싱처 헌 하오."
       },
       {
         "speaker": "B",
-        "text": "好的，请在这边登记一下。",
-        "reading": "hǎo de, qǐng zài zhè biān dēngjì yí xià.",
-        "ko": "네, 이쪽에서 잠깐 등록해 주세요.",
-        "pronun": "하오 더, 칭 짜이 쪄 비엔 덩지 이 시아."
+        "text": "是啊！我也喜欢露营。",
+        "reading": "shì a! wǒ yě xǐhuan lùyíng.",
+        "ko": "맞아요! 저는 캠핑도 좋아해요.",
+        "pronun": "스 아! 워 예 시환 루잉."
       },
       {
         "speaker": "A",
-        "text": "谢谢。对了，从这里去火车站怎么走？",
-        "reading": "xièxie. duìle, cóng zhèlǐ qù huǒchēzhàn zěnme zǒu?",
-        "ko": "감사합니다. 아, 여기서 기차역까지 어떻게 가나요?",
-        "pronun": "시에시에. 뚜이러, 총 쪄리 취 훠처잔 쩐머 조우?"
+        "text": "露营很有意思。",
+        "reading": "lùyíng hěn yǒu yìsi.",
+        "ko": "캠핑은 아주 재미있어요.",
+        "pronun": "루잉 헌 요우 이쓰."
       },
       {
         "speaker": "B",
-        "text": "您坐地铁二号线，坐四站就到了。",
-        "reading": "nín zuò dìtiě èr hào xiàn, zuò sì zhàn jiù dào le.",
-        "ko": "2호선 지하철 타시고, 네 정거장 가면 도착해요.",
-        "pronun": "닌 조오 띠에얼 하오 시엔, 조오 쓰 잔 지우 따오 러."
+        "text": "我们一起去户外活动吧！",
+        "reading": "wǒmen yīqǐ qù hùwài huódòng ba!",
+        "ko": "우리 같이 야외 활동하러 가요!",
+        "pronun": "워먼 이치 취 후와이 후똥 바!"
       },
       {
         "speaker": "A",
-        "text": "好的，我知道了。谢谢！",
-        "reading": "hǎo de, wǒ zhīdào le. xièxie!",
-        "ko": "네, 알겠습니다. 감사합니다!",
-        "pronun": "하오 더, 워 쯔따오 러. 시에시에!"
-      },
-      {
-        "speaker": "A",
-        "text": "你好，请给我来一份宫保鸡丁。",
-        "reading": "nǐ hǎo, qǐng gěi wǒ lái yí fèn gōngbǎo jīdīng.",
-        "ko": "안녕하세요, 쿵바오 닭고기 요리 하나 주세요.",
-        "pronun": "니하오, 칭 게이 워 라이 이 펀 꽁바오 지딩."
+        "text": "好主意！",
+        "reading": "hǎo zhǔyi!",
+        "ko": "좋은 생각이에요!",
+        "pronun": "하오 쭈이!"
       },
       {
         "speaker": "B",
-        "text": "好的，请稍等。",
-        "reading": "hǎo de, qǐng shāo děng.",
-        "ko": "네, 잠시만 기다려 주세요.",
-        "pronun": "하오 더, 칭 샤오 덩."
-      },
-      {
-        "speaker": "A",
-        "text": "还有，请给我来一碗米饭。",
-        "reading": "hái yǒu, qǐng gěi wǒ lái yì wǎn mǐfàn.",
-        "ko": "그리고, 밥 한 그릇 주세요.",
-        "pronun": "하이 요우, 칭 게이 워 라이 이 완 미판."
+        "text": "太好了！",
+        "reading": "tài hǎo le!",
+        "ko": "정말 좋아요!",
+        "pronun": "타이 하오 러!"
       }
     ]
   },
-  "zh_daily_work": {
+  "zh_beginner_work": {
     "type": "script",
     "lines": [
       {
         "speaker": "A",
-        "text": "嗨，王经理，关于下周的季度报告会议，我有些想法。",
-        "reading": "hāi, Wáng jīnglǐ, guānyú xià zhōu de jìdù bàogào huìyì, wǒ yǒuxiē xiǎngfǎ.",
-        "ko": "안녕하세요, 왕 부장님. 다음 주 분기 보고회에 대해 몇 가지 생각이 있습니다.",
-        "pronun": "하이, 왕 징리, 꽌위 샤 저우 더 지두 바오가오 후이이, 워 요우시에 시앙파."
+        "text": "大家好，会议开始了。",
+        "reading": "dà jiā hǎo, huì yì kāi shǐ le.",
+        "ko": "여러분, 회의가 시작됐어요.",
+        "pronun": "따 지아 하오, 후이 이 카이 쓰 러."
       },
       {
         "speaker": "B",
-        "text": "哦？你说说看，我洗耳恭听。",
-        "reading": "ó? nǐ shuōshuo kàn, wǒ xǐ ěr gōng tīng.",
-        "ko": "오? 말씀해 보세요. 귀 기울여 듣겠습니다.",
-        "pronun": "어? 니 슈오슈오 칸, 워 시 얼 꽁 팅."
+        "text": "好的，我准备好了。",
+        "reading": "hǎo de, wǒ zhǔn bèi hǎo le.",
+        "ko": "네, 준비됐어요.",
+        "pronun": "하오 더, 워 쮸언 베이 하오 러."
       },
       {
         "speaker": "A",
-        "text": "我觉得我们可以增加一些数据可视化图表，这样更容易理解。",
-        "reading": "wǒ juéde wǒmen kěyǐ zēngjiā yīxiē shùjù kěshìhuà túbiǎo, zhèyàng gèng róngyì lǐjiě.",
-        "ko": "데이터 시각화 차트를 좀 더 추가하면 이해하기 쉬울 것 같습니다.",
-        "pronun": "워 쥐어더 워먼 커이 쩡지아 이시에 슈주 커스화 투뱌오, 쩌양 껑 롱이 리지에."
+        "text": "这是今天的议程。",
+        "reading": "zhè shì jīn tiān de yì chéng.",
+        "ko": "이것이 오늘의 안건입니다.",
+        "pronun": "쪄 쓰 진 티엔 더 이 쳉."
       },
       {
         "speaker": "B",
-        "text": "这个提议不错。还有什么吗？",
-        "reading": "zhège tíyì bùcuò. hái yǒu shénme ma?",
-        "ko": "좋은 제안입니다. 또 다른 생각은요?",
-        "pronun": "쩌거 티이 뿌추어. 하이 요우 션머 마?"
+        "text": "我明白了。",
+        "reading": "wǒ míng bai le.",
+        "ko": "알겠습니다.",
+        "pronun": "워 밍 바이 러."
       },
       {
         "speaker": "A",
-        "text": "另外，我建议让每个部门的负责人简短地汇报一下他们的进度。",
-        "reading": "lìngwài, wǒ jiànyì ràng měi ge bùmén de fùzérén jiǎnduǎn de huìbào yīxià tāmen de jìndù.",
-        "ko": "그리고 각 부서 책임자들이 진행 상황을 간략하게 보고하도록 제안합니다.",
-        "pronun": "링와이, 워 지아니 랑 메이 거 부먼 더 푸저런 지엔두안 더 후이바오 이시아 타먼 더 진두."
+        "text": "这是你的报告。",
+        "reading": "zhè shì nǐ de bào gào.",
+        "ko": "이것은 당신의 보고서입니다.",
+        "pronun": "쪄 쓰 니 더 빠오 까오."
       },
       {
         "speaker": "B",
-        "text": "嗯，这有助于大家了解整体情况。我会考虑的。",
-        "reading": "èn, zhè yǒu zhù yú dàjiā liǎojiě zhěngtǐ qíngkuàng. wǒ huì kǎolǜ de.",
-        "ko": "음, 이는 모두가 전체 상황을 파악하는 데 도움이 될 것입니다. 고려해 보겠습니다.",
-        "pronun": "은, 저 요우 주 위 다지아 리아오지에 쩡티 칭쿠앙. 워 후이 카오뤼 더."
+        "text": "谢谢，我会仔细看。",
+        "reading": "xiè xie, wǒ huì zǐ xì kàn.",
+        "ko": "감사합니다, 잘 보겠습니다.",
+        "pronun": "시에 시에, 워 후이 쯔 시 칸."
       },
       {
         "speaker": "A",
-        "text": "谢谢王经理！另外，关于上个月那个项目的反馈，我有一些初步的总结。",
-        "reading": "xièxie Wáng jīnglǐ! lìngwài, guānyú shàng ge yuè nàge xiàngmù de fǎnkuì, wǒ yǒu yīxiē chūbù de zǒngjié.",
-        "ko": "감사합니다, 왕 부장님! 그리고 지난달 그 프로젝트에 대한 피드백과 관련하여, 몇 가지 초기 요약이 있습니다.",
-        "pronun": "시에시에 왕 징리! 링와이, 꽌위 상 거 위에 나거 시앙무 더 판쿠이, 워 요 이시에 추부 더 종지에."
+        "text": "请给出你的意见。",
+        "reading": "qǐng gěi chū nǐ de yì jiàn.",
+        "ko": "의견을 말해주세요.",
+        "pronun": "칭 게이 추 니 더 이 지엔."
       },
       {
         "speaker": "B",
-        "text": "好的，我很想听听你的看法。",
-        "reading": "hǎo de, wǒ hěn xiǎng tīngting nǐ de kànfǎ.",
-        "ko": "네, 당신의 의견을 듣고 싶습니다.",
-        "pronun": "하오 더, 워 헌 시앙 팅팅 니 더 칸파."
+        "text": "我的意见是这样。",
+        "reading": "wǒ de yì jiàn shì zhè yàng.",
+        "ko": "제 의견은 이렇습니다.",
+        "pronun": "워 더 이 지엔 쓰 쪄 양."
       },
       {
         "speaker": "A",
-        "text": "总体来说，项目进展顺利，但我们在沟通方面还有改进空间。",
-        "reading": "zǒngtǐ lái shuō, xiàngmù jìnzhǎn shùnlì, dàn wǒmen zài gōutōng fāngmiàn hái yǒu gǎijìn kōngjiān.",
-        "ko": "전반적으로 프로젝트는 순조롭게 진행되었지만, 저희는 소통 측면에서 개선할 여지가 있습니다.",
-        "pronun": "쫑티 라이 슈오, 시앙무 진잔 슌리, 단 워먼 자이 꽌통 팡미엔 하이 요 가이지인 꽁지엔."
+        "text": "非常好！",
+        "reading": "fēi cháng hǎo!",
+        "ko": "아주 좋아요!",
+        "pronun": "페이 창 하오!"
       },
       {
         "speaker": "B",
-        "text": "你说得对。我们下次会注意的。",
-        "reading": "nǐ shuō de duì. wǒmen xià cì huì zhùyì de.",
-        "ko": "맞는 말씀입니다. 다음에는 주의하겠습니다.",
-        "pronun": "니 슈오 더 두이. 워먼 샤 치 후이 주이 더."
+        "text": "谢谢您的反馈。",
+        "reading": "xiè xie nín de fǎn kuì.",
+        "ko": "피드백 감사합니다.",
+        "pronun": "시에 시에 닌 더 판 퀘이."
       }
     ]
   },
-  "zh_business_travel": {
+  "zh_daily_daily": {
     "type": "script",
     "lines": [
       {
         "speaker": "A",
-        "text": "您好，我想预订一间明天的单人商务房。",
-        "reading": "Nín hǎo, wǒ xiǎng yùdìng yī jiān míngtiān de dānrén shāngwù fáng.",
-        "ko": "안녕하세요, 내일 싱글 비즈니스룸 하나 예약하고 싶습니다.",
-        "pronun": "닌 하오, 워 시앙 위딩 이 지엔 밍티엔 더 다런 샹우 팡."
+        "text": "早！今天天气真不错。",
+        "reading": "zǎo! jīn tiān tiān qì zhēn bú cuò.",
+        "ko": "안녕! 오늘 날씨 정말 좋다.",
+        "pronun": "짜오! 진 티엔 티엔 치 젠 부 추어."
       },
       {
         "speaker": "B",
-        "text": "好的，请问您需要含早餐的吗？",
-        "reading": "Hǎo de, qǐngwèn nín xūyào hán zǎocān de ma?",
-        "ko": "네, 알겠습니다. 조식 포함으로 하시겠어요?",
-        "pronun": "하오 더, 칭원 닌 쉬야오 한 짜오찬 더 마?"
+        "text": "是啊，阳光明媚，特别适合出门。",
+        "reading": "shì a, yáng guāng míng mèi, tè bié shì hé chū mén.",
+        "ko": "응, 햇살이 눈부셔서 밖에 나가기 딱 좋아.",
+        "pronun": "스 아, 양 꽌 밍 메이, 테 비에 스 허 추 멘."
       },
       {
         "speaker": "A",
-        "text": "是的，含早餐的，谢谢。",
-        "reading": "Shì de, hán zǎocān de, xièxie.",
-        "ko": "네, 조식 포함으로 부탁드립니다. 감사합니다.",
-        "pronun": "스 더, 한 짜오찬 더, 시에시에."
+        "text": "我刚从楼下咖啡馆回来。",
+        "reading": "wǒ gāng cóng lóu xià kā fēi guǎn huí lái.",
+        "ko": "방금 아래층 카페에서 돌아왔어.",
+        "pronun": "워 깡 총 로우 시아 카 페이 꽌 후이 라이."
       },
       {
         "speaker": "B",
-        "text": "好的，您能告诉我您的姓名和联系方式吗？",
-        "reading": "Hǎo de, nín néng gàosù wǒ nín de xìngmíng hé liánxì fāngshì ma?",
-        "ko": "네, 성함과 연락처를 알려주시겠어요?",
-        "pronun": "하오 더, 닌 넝 가오수 워 닌 더 싱밍 허 리엔시 팡시 마?"
+        "text": "哦？你每天都去那里吗？",
+        "reading": "ó? nǐ měi tiān dōu qù nà li ma?",
+        "ko": "오? 매일 거기 가는 거야?",
+        "pronun": "오? 니 메이 티엔 도우 취 나 리 마?"
       },
       {
         "speaker": "A",
-        "text": "没问题，我叫李明，我的电话是138XXXXXXXX。",
-        "reading": "Méi wèntí, wǒ jiào Lǐ Míng, wǒ de diànhuà shì 138XXXXXXXX.",
-        "ko": "문제 없습니다. 제 이름은 리밍이고, 전화번호는 138XXXXXXXX입니다.",
-        "pronun": "메이 원티, 워 지아오 리 밍, 워 더 디엔화 스 이산바XXXXXXXX."
+        "text": "差不多，我喜欢那里的咖啡。",
+        "reading": "chà bù duō, wǒ xǐ huan nà li de kā fēi.",
+        "ko": "거의 그래, 난 거기 커피가 좋아.",
+        "pronun": "차 부 뚜어, 워 시환 나 리 더 카 페이."
       },
       {
         "speaker": "B",
-        "text": "好的，预订成功了。请问您还需要其他服务吗？",
-        "reading": "Hǎo de, yùdìng chénggōng le. Qǐngwèn nín hái xūyào qítā fúwù ma?",
-        "ko": "네, 예약이 완료되었습니다. 다른 필요하신 서비스가 있으신가요?",
-        "pronun": "하오 더, 위딩 청공 러. 칭원 닌 하이 쉬야오 치타 푸우 마?"
+        "text": "我也想去试试，下次一起去吧。",
+        "reading": "wǒ yě xiǎng qù shì shi, xià cì yī qǐ qù ba.",
+        "ko": "나도 한번 가보고 싶다, 다음번에 같이 갈까?",
+        "pronun": "워 예 시앙 취 스 스, 시아 츠 이 치 취 바."
       },
       {
         "speaker": "A",
-        "text": "不用了，谢谢。请问去机场的班车是几点？",
-        "reading": "Bù yòng le, xièxie. Qǐngwèn qù jīchǎng de bānchē shì jǐ diǎn?",
-        "ko": "아닙니다, 감사합니다. 공항 셔틀버스는 몇 시에 출발하나요?",
-        "pronun": "부 용 러, 시에시에. 칭원 취 지창 더 반처 스 지 디엔?"
+        "text": "好啊！你通常早上几点起床？",
+        "reading": "hǎo a! nǐ tōng cháng zǎo shang jǐ diǎn qǐ chuáng?",
+        "ko": "좋아! 너는 보통 아침에 몇 시에 일어나?",
+        "pronun": "하오 아! 니 통 창 짜오 샹 지 뎬 치 추앙?"
       },
       {
         "speaker": "B",
-        "text": "班车是每小时一班，上午八点开始。",
-        "reading": "Bānchē shì měi xiǎoshí yī bān, shàngwǔ bā diǎn kāishǐ.",
-        "ko": "셔틀버스는 매시간 한 대씩 운행하며, 오전 8시부터 시작합니다.",
-        "pronun": "반처 스 메이 시아오스 이 반, 샹우 빠 디엔 카이스."
+        "text": "我一般是七点半，然后看看新闻。",
+        "reading": "wǒ yī bān shì qī diǎn bàn, rán hòu kàn kan xīn wén.",
+        "ko": "나는 보통 7시 반, 그리고 나서 뉴스를 좀 봐.",
+        "pronun": "워 이 반 스 치 뎬 반, 란 허우 칸 칸 신 원."
       },
       {
         "speaker": "A",
-        "text": "好的，我明白了。谢谢您的帮助。",
-        "reading": "Hǎo de, wǒ míngbái le. Xièxie nín de bāngzhù.",
-        "ko": "네, 알겠습니다. 도와주셔서 감사합니다.",
-        "pronun": "하오 더, 워 밍바이 러. 시에시에 닌 더 방주."
+        "text": "真勤快！我有时候会赖床。",
+        "reading": "zhēn qín kuài! wǒ yǒu shí hou huì lài chuáng.",
+        "ko": "정말 부지런하네! 나는 가끔 더 자.",
+        "pronun": "젠 친 콰이! 워 요우 스허 후이 라이 추앙."
       },
       {
         "speaker": "B",
-        "text": "不客气，祝您旅途愉快！",
-        "reading": "Bù kèqi, zhù nín lǚtú yúkuài!",
-        "ko": "천만에요, 즐거운 여행 되세요!",
-        "pronun": "부 커치, 주 닌 뤼투 위콰이!"
+        "text": "哈哈，没关系，今天天气这么好，就当放松一下吧。",
+        "reading": "hā hā, méi guān xi, jīn tiān tiān qì zhè me hǎo, jiù dàng fàng sōng yī xià ba.",
+        "ko": "하하, 괜찮아, 오늘 날씨가 이렇게 좋으니, 좀 쉬는 걸로 하자.",
+        "pronun": "하 하, 메이 꽌 시, 진 티엔 티엔 치 저 메 하오, 지우 당 팡 쏭 이 시아 바."
       }
     ]
   },
-  "es_beginner_travel": {
+  "es_beginner_hobby": {
     "type": "script",
     "lines": [
       {
         "speaker": "A",
-        "text": "Hola, quiero una habitación.",
+        "text": "Hola, ¿qué te gusta hacer en tu tiempo libre?",
         "reading": "",
-        "ko": "안녕하세요, 방 하나 주세요.",
-        "pronun": "올라, 끼에로 우나 아비따씨온."
+        "ko": "안녕하세요, 여가 시간에 무엇을 하는 것을 좋아하세요?",
+        "pronun": "올라, 케 떼 구스따 아쎄르 엔 뚜 띰뽀 리브레?"
       },
       {
         "speaker": "B",
-        "text": "¿Para una persona?",
+        "text": "Me gusta mucho el ciclismo.",
         "reading": "",
-        "ko": "한 명 맞으세요?",
-        "pronun": "빠라 우나 뻬르쏘나?"
+        "ko": "저는 자전거 타는 것을 아주 좋아해요.",
+        "pronun": "메 구스따 무초 엘 씨끌리스모."
       },
       {
         "speaker": "A",
-        "text": "Sí, solo.",
+        "text": "¿Ciclismo? ¡Qué interesante!",
         "reading": "",
-        "ko": "네, 혼자요.",
-        "pronun": "씨, 쏠로."
+        "ko": "자전거 타기요? 정말 흥미롭네요!",
+        "pronun": "씨끌리스모? 께 인떼레스안떼!"
       },
       {
         "speaker": "B",
-        "text": "Aquí tiene la llave.",
+        "text": "Sí, salgo a montar en bicicleta todos los fines de semana.",
         "reading": "",
-        "ko": "여기 열쇠 있습니다.",
-        "pronun": "아끼 띠에네 라 야베."
+        "ko": "네, 저는 주말마다 자전거 타러 나가요.",
+        "pronun": "시, 살고 아 몬따르 엔 비씨끌레따 또도스 로스 피네스 데 세마나."
       },
       {
         "speaker": "A",
-        "text": "¿Dónde está el baño?",
+        "text": "Yo prefiero el senderismo y el camping.",
         "reading": "",
-        "ko": "화장실이 어디에 있나요?",
-        "pronun": "돈데 에스따 엘 바뇨?"
+        "ko": "저는 하이킹과 캠핑을 더 좋아해요.",
+        "pronun": "요 쁘레피에로 엘 쎈데리스모 이 엘 캄핑."
       },
       {
         "speaker": "B",
-        "text": "Al final del pasillo.",
+        "text": "¿Camping? ¿Te gusta estar al aire libre?",
         "reading": "",
-        "ko": "복도 끝에 있습니다.",
-        "pronun": "알 피날 델 빠시요."
+        "ko": "캠핑이요? 야외에 있는 것을 좋아하시나요?",
+        "pronun": "캄핑? 떼 구스따 에스따르 알 아이레 리브레?"
       },
       {
         "speaker": "A",
-        "text": "Gracias. ¿Y el restaurante?",
+        "text": "Sí, me encanta.",
         "reading": "",
-        "ko": "감사합니다. 그리고 식당은요?",
-        "pronun": "그라씨아스. 찌 엘 레스따우란떼?"
+        "ko": "네, 정말 좋아해요.",
+        "pronun": "시, 메 잉깐따."
       },
       {
         "speaker": "B",
-        "text": "En la planta baja.",
+        "text": "Es muy bueno para relajarse.",
         "reading": "",
-        "ko": "1층에 있습니다.",
-        "pronun": "엔 라 쁠란따 바하."
+        "ko": "휴식을 취하기에 아주 좋아요.",
+        "pronun": "에스 무이 부에노 빠라 렐라하르세."
       },
       {
         "speaker": "A",
-        "text": "¿Qué recomienda?",
+        "text": "Estoy de acuerdo.",
         "reading": "",
-        "ko": "무엇을 추천하시나요?",
-        "pronun": "께 레꼬미엔다?"
+        "ko": "동의해요.",
+        "pronun": "에스또이 데 아꾸에르도."
       },
       {
         "speaker": "B",
-        "text": "La paella es muy buena.",
+        "text": "¿Vamos a hacer una actividad al aire libre juntos alguna vez?",
         "reading": "",
-        "ko": "빠에야가 아주 맛있어요.",
-        "pronun": "라 빠에야 에스 무이 부에나."
+        "ko": "언젠가 같이 야외 활동을 하러 갈까요?",
+        "pronun": "바모스 아 아쎄르 우나 악띠비다드 알 아이레 리브레 훈또스 알구나 베스?"
       }
     ]
   },
-  "fr_beginner_work": {
+  "es_beginner_work": {
     "type": "script",
     "lines": [
       {
         "speaker": "A",
-        "text": "Bonjour ! Comment ça va ?",
-        "reading": "Bonjour ! Comment ça va ?",
-        "ko": "안녕하세요! 어떻게 지내세요?",
-        "pronun": "봉주르! 꼬멍 싸 바?"
+        "text": "Hola Juan, ¿cómo estás?",
+        "reading": "Hola Juan, ¿cómo estás?",
+        "ko": "안녕, 후안. 어떻게 지내?",
+        "pronun": "올라 후안, 꼬모 에스따스?"
       },
       {
         "speaker": "B",
-        "text": "Ça va bien, merci. Et vous ?",
-        "reading": "Ça va bien, merci. Et vous ?",
-        "ko": "잘 지내요, 감사합니다. 당신은요?",
-        "pronun": "싸 바 비앙, 메흐씨. 에 부?"
+        "text": "Hola María, estoy bien, gracias. ¿Y tú?",
+        "reading": "Hola María, estoy bien, gracias. ¿Y tú?",
+        "ko": "안녕, 마리아. 잘 지내, 고마워. 너는?",
+        "pronun": "올라 마리아, 에스또이 비엔, 그라시아스. 이 뚜?"
       },
       {
         "speaker": "A",
-        "text": "Très bien. Nous avons une réunion aujourd'hui.",
-        "reading": "Très bien. Nous avons une réunion aujourd'hui.",
-        "ko": "아주 좋아요. 오늘 회의가 있습니다.",
-        "pronun": "트헤 비앙. 누 자봉 윈 헤위니옹 오주흐뒤."
+        "text": "Yo también, gracias. ¿La reunión fue bien?",
+        "reading": "Yo también, gracias. ¿La reunión fue bien?",
+        "ko": "나도 그래, 고마워. 회의는 잘 됐어?",
+        "pronun": "요 탐비엔, 그라시아스. 라 레우니온 푸에 비엔?"
       },
       {
         "speaker": "B",
-        "text": "Oui, je sais. À quelle heure ?",
-        "reading": "Oui, je sais. À quelle heure ?",
-        "ko": "네, 알아요. 몇 시에 시작하나요?",
-        "pronun": "위, 쥬 세. 아 껠 뢰흐?"
+        "text": "Sí, fue muy productiva. Tuvimos buenas ideas.",
+        "reading": "Sí, fue muy productiva. Tuvimos buenas ideas.",
+        "ko": "응, 아주 생산적이었어. 좋은 아이디어들이 나왔어.",
+        "pronun": "시, 푸에 무이 프로둑띠바. 뚜비모스 부에나스 이데아스."
       },
       {
         "speaker": "A",
-        "text": "La réunion commence à dix heures.",
-        "reading": "La réunion commence à dix heures.",
-        "ko": "회의는 10시에 시작합니다.",
-        "pronun": "라 헤위니옹 꼬멍스 아 디 줘흐."
+        "text": "Me alegro mucho. ¿Recibiste mi presentación?",
+        "reading": "Me alegro mucho. ¿Recibiste mi presentación?",
+        "ko": "정말 다행이야. 내 발표 자료 받았어?",
+        "pronun": "메 알레그로 무초. 레시비스떼 미 프레센따씨온?"
       },
       {
         "speaker": "B",
-        "text": "D'accord. J'ai préparé ma présentation.",
-        "reading": "D'accord. J'ai préparé ma présentation.",
-        "ko": "알겠습니다. 제 발표를 준비했어요.",
-        "pronun": "다꼬흐. 제 프레빠헤 마 프레장타씨옹."
+        "text": "Sí, la revisé anoche. Me gustó.",
+        "reading": "Sí, la revisé anoche. Me gustó.",
+        "ko": "응, 어젯밤에 검토했어. 마음에 들었어.",
+        "pronun": "시, 라 레비세 아노체. 메 구스또."
       },
       {
         "speaker": "A",
-        "text": "Parfait ! J'ai hâte de voir.",
-        "reading": "Parfait ! J'ai hâte de voir.",
-        "ko": "완벽해요! 보고 싶어요.",
-        "pronun": "빠흐페! 제 아뜨 드 부와흐."
+        "text": "Gracias. Necesito tu opinión sobre algo.",
+        "reading": "Gracias. Necesito tu opinión sobre algo.",
+        "ko": "고마워. 뭔가에 대해 네 의견이 필요해.",
+        "pronun": "그라시아스. 네세씨또 뚜 오피니온 소브레 알그로."
       },
       {
         "speaker": "B",
-        "text": "Merci. Je voudrais avoir votre avis.",
-        "reading": "Merci. Je voudrais avoir votre avis.",
-        "ko": "감사합니다. 당신의 의견을 듣고 싶어요.",
-        "pronun": "메흐씨. 쥬 부드헤 아부와흐 보뜨흐 아비."
+        "text": "Claro, dime. Estoy aquí para ayudarte.",
+        "reading": "Claro, dime. Estoy aquí para ayudarte.",
+        "ko": "물론이지, 말해봐. 도와주려고 여기 있어.",
+        "pronun": "끌라로, 디메. 에스또이 아끼 빠라 아이우다르떼."
+      }
+    ]
+  },
+  "es_daily_travel": {
+    "type": "script",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hola, ¿tienen una reserva a nombre de Kim?",
+        "reading": "",
+        "ko": "안녕하세요, 김 씨 앞으로 예약하신 것이 있나요?",
+        "pronun": "올라, 티에넨 우나 레세르바 아 노므레 데 킴?"
+      },
+      {
+        "speaker": "B",
+        "text": "Sí, soy yo. Tengo una reserva para dos noches.",
+        "reading": "",
+        "ko": "네, 접니다. 이틀 밤 예약했습니다.",
+        "pronun": "시, 소이 요. 텡고 우나 레세르바 파라 도스 노체스."
       },
       {
         "speaker": "A",
-        "text": "Bien sûr, je vous donnerai mon feedback.",
-        "reading": "Bien sûr, je vous donnerai mon feedback.",
-        "ko": "물론이죠, 제 피드백을 드리겠습니다.",
-        "pronun": "비앙 쉬흐, 쥬 부 도네흐 몽 피드바끄."
+        "text": "Perfecto. Su habitación está en el tercer piso. Aquí tiene la llave.",
+        "reading": "",
+        "ko": "완벽합니다. 객실은 3층에 있습니다. 여기 열쇠입니다.",
+        "pronun": "페르펙토. 수 아비타시온 에스타 엔 엘 테르세르 피소. 아키 티에네 라 야베."
+      },
+      {
+        "speaker": "B",
+        "text": "Gracias. ¿Sabe dónde está el ascensor?",
+        "reading": "",
+        "ko": "감사합니다. 엘리베이터가 어디 있는지 아세요?",
+        "pronun": "그라시아스. 사베 돈데 에스타 엘 아센소르?"
+      },
+      {
+        "speaker": "A",
+        "text": "Sí, está justo al final del pasillo a la derecha.",
+        "reading": "",
+        "ko": "네, 복도 끝 오른쪽으로 바로 있습니다.",
+        "pronun": "시, 에스타 후스토 알 피날 델 파시요 아 라 데레차."
+      },
+      {
+        "speaker": "B",
+        "text": "Genial. Y después de dejar las maletas, ¿hay algún restaurante cercano recomendado?",
+        "reading": "",
+        "ko": "좋아요. 짐을 두고 나면, 추천할 만한 가까운 식당이 있나요?",
+        "pronun": "헤니알. 이 데스푸에스 데 데하르 라스 말레타스, 아이 알군 레스타우란테 세르카노 레코멘다도?"
+      },
+      {
+        "speaker": "A",
+        "text": "Por supuesto. A la vuelta de la esquina, hay una pizzeria muy buena.",
+        "reading": "",
+        "ko": "물론이죠. 모퉁이를 돌면 아주 맛있는 피자집이 있습니다.",
+        "pronun": "포르 수에스토. 아 라 부엘타 데 라 에스끼나, 아이 우나 피체리아 무이 부에나."
+      },
+      {
+        "speaker": "B",
+        "text": "¡Estupendo! Muchas gracias por su ayuda.",
+        "reading": "",
+        "ko": "훌륭하네요! 도움 주셔서 정말 감사합니다.",
+        "pronun": "에스투펜도! 무차스 그라시아스 포르 수 아유다."
+      }
+    ]
+  },
+  "de_business_travel": {
+    "type": "script",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Guten Tag, ich hätte gerne ein Einzelzimmer für zwei Nächte.",
+        "reading": "",
+        "ko": "안녕하세요, 2박 동안 1인실을 원합니다.",
+        "pronun": "구텐 탁, 이히 헤테 게르네 아인 아인첼침머 퓌어 츠바이 네히테."
+      },
+      {
+        "speaker": "B",
+        "text": "Selbstverständlich. Können Sie bitte Ihren Pass vorlegen?",
+        "reading": "",
+        "ko": "물론입니다. 여권을 보여주시겠어요?",
+        "pronun": "젤프슈테엔딜리히. 쾰넨 지 비테 이렌 파스 포어레겐?"
+      },
+      {
+        "speaker": "A",
+        "text": "Hier bitte. Gibt es hier in der Nähe ein gutes Restaurant?",
+        "reading": "",
+        "ko": "여기 있습니다. 근처에 괜찮은 식당이 있나요?",
+        "pronun": "히어 비테. 깁트 에스 히어 인 데어 네에 아인 구테스 레스토랑?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ja, direkt gegenüber ist ein sehr empfehlenswertes italienisches Restaurant.",
+        "reading": "",
+        "ko": "네, 바로 맞은편에 아주 추천할 만한 이탈리안 레스토랑이 있습니다.",
+        "pronun": "야, 디렉트 게겐휘버 이스트 아인 제어 엠펠렌스베어테스 이탈리에니셰스 레스토랑."
+      },
+      {
+        "speaker": "A",
+        "text": "Perfekt. Und wie komme ich am besten zum Flughafen?",
+        "reading": "",
+        "ko": "완벽하네요. 그리고 공항에는 어떻게 가는 것이 가장 좋나요?",
+        "pronun": "페어펙트. 운트 비 콤메 이히 암 베스텐 춤 플룩하펜?"
+      },
+      {
+        "speaker": "B",
+        "text": "Nehmen Sie den Bus Linie 7. Der fährt direkt zum Terminal.",
+        "reading": "",
+        "ko": "7번 버스를 타시면 됩니다. 터미널까지 바로 갑니다.",
+        "pronun": "네멘 지 덴 부스 리니에 쳬븐. 데어 페어트 디렉트 춤 터미널."
+      },
+      {
+        "speaker": "A",
+        "text": "Wie lange dauert die Fahrt ungefähr?",
+        "reading": "",
+        "ko": "이동 시간은 대략 얼마나 걸리나요?",
+        "pronun": "비 랑게 도어어트 디 파어트 웅게페어?"
+      },
+      {
+        "speaker": "B",
+        "text": "Etwa 30 Minuten, je nach Verkehr.",
+        "reading": "",
+        "ko": "약 30분 정도 걸립니다, 교통 상황에 따라 달라질 수 있습니다.",
+        "pronun": "엣바 드라이시히 미누텐, 예 나흐 페어케어."
+      },
+      {
+        "speaker": "A",
+        "text": "Vielen Dank für Ihre Hilfe.",
+        "reading": "",
+        "ko": "도와주셔서 정말 감사합니다.",
+        "pronun": "필렌 당크 퓌어 이레 힐페."
+      },
+      {
+        "speaker": "B",
+        "text": "Gern geschehen. Einen schönen Aufenthalt!",
+        "reading": "",
+        "ko": "천만에요. 즐거운 체류 되세요!",
+        "pronun": "게른 게셰엔. 아이넨 쇠넨 아우펜탈트!"
+      }
+    ]
+  },
+  "de_business_work": {
+    "type": "script",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Guten Morgen, Frau Kim. Ich hoffe, Sie hatten ein angenehmes Wochenende.",
+        "reading": "",
+        "ko": "김 선생님, 좋은 아침입니다. 주말 잘 보내셨기를 바랍니다.",
+        "pronun": "구텐 모르겐, 프라우 김. 이히 회페, 지 하텐 아이네스 안게네메스 보헨엔데."
+      },
+      {
+        "speaker": "B",
+        "text": "Guten Morgen, Herr Müller. Ja, danke, es war sehr erholsam. Wie war Ihres?",
+        "reading": "",
+        "ko": "뮐러 선생님, 좋은 아침입니다. 네, 감사합니다. 아주 편안했습니다. 선생님은 어떠셨어요?",
+        "pronun": "구텐 모르겐, 헤어 뮐러. 야, 당케, 에스 바 져 에르홀잠. 비 바 이레스?"
+      },
+      {
+        "speaker": "A",
+        "text": "Auch gut, danke der Nachfrage. Wir haben die Projektfortschritte besprochen, richtig?",
+        "reading": "",
+        "ko": "저도 좋았습니다. 물어봐 주셔서 감사합니다. 저희 프로젝트 진행 상황에 대해 논의했죠, 맞습니까?",
+        "pronun": "아우흐 구트, 당케 데어 나흐프라게. 비어 하벤 디 프로예크트포르슈리테 베슈프로헨, 리히티히?"
+      },
+      {
+        "speaker": "B",
+        "text": "Genau. Ich wollte Ihnen ein kurzes Update geben und Ihr Feedback einholen.",
+        "reading": "",
+        "ko": "맞습니다. 제가 간단한 업데이트를 드리고 선생님의 피드백을 받고 싶었습니다.",
+        "pronun": "게나우. 이히 볼테 이넨 아이네스 쿠어체스 업데이트 게벤 운트 이어 피드백 아인홀렌."
+      },
+      {
+        "speaker": "A",
+        "text": "Sehr gut. Ich bin gespannt auf Ihre Präsentation der Ergebnisse.",
+        "reading": "",
+        "ko": "아주 좋습니다. 결과 발표를 기대하고 있습니다.",
+        "pronun": "져 구트. 이히 빈 게슈판트 아우프 이레 프레젠타치온 데어 에어게브니세."
+      },
+      {
+        "speaker": "B",
+        "text": "Ich habe auch einige Punkte identifiziert, die wir noch verbessern könnten.",
+        "reading": "",
+        "ko": "저희가 아직 개선할 수 있는 몇 가지 사항도 파악했습니다.",
+        "pronun": "이히 하베 아우흐 아이니게 푼크테 인덴티피치어트, 디 비어 노흐 베세른 쾨넨텐."
+      },
+      {
+        "speaker": "A",
+        "text": "Das ist wichtig. Konstruktive Kritik hilft uns allen, uns weiterzuentwickeln.",
+        "reading": "",
+        "ko": "그것이 중요합니다. 건설적인 비판은 우리 모두가 발전하는 데 도움이 됩니다.",
+        "pronun": "다스 이스트 비히티히. 콘스트룩티브 크리틱 힐프트 운스 알렌, 운스 바이터추엔트비클른."
+      },
+      {
+        "speaker": "B",
+        "text": "Ich bin bereit, wenn Sie es sind. Haben wir genügend Zeit für eine ausführliche Diskussion?",
+        "reading": "",
+        "ko": "선생님이 준비되셨다면 저도 준비되었습니다. 충분한 논의를 위한 시간이 충분히 있나요?",
+        "pronun": "이히 빈 베라이트, 벤 지 에스 진트. 하벤 비어 게뉘겐 사이트 퓌르 아이네 아우스퓌를리헤 디스쿠시온?"
+      },
+      {
+        "speaker": "A",
+        "text": "Ja, wir haben den Zeitplan entsprechend angepasst. Lassen Sie uns beginnen.",
+        "reading": "",
+        "ko": "네, 시간 계획을 그에 맞게 조정했습니다. 시작하도록 하죠.",
+        "pronun": "야, 비어 하벤 덴 차이트플란 엔트슈프레헨트 안게파스트. 라센 지 운스 베기넨."
       }
     ]
   }
